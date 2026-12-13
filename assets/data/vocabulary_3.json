@@ -1,0 +1,4377 @@
+[
+ {
+  "id": "w055",
+  "filipino": "isa",
+  "english": "one",
+  "definition": "The number 1.",
+  "exampleFilipino": "May isa akong aso.",
+  "exampleEnglish": "I have one dog.",
+  "pronunciation": "ee-SAH",
+  "syllables": [
+   "i",
+   "sa"
+  ],
+  "usage": "Numbers join a noun with 'na' or '-ng', as in 'isang aklat' (one book) and 'apat na bata' (four children). You may also hear Spanish-style numbers (uno, dos, tres) for time, money, and age.",
+  "related": [
+   {
+    "filipino": "Dalawa",
+    "english": "two"
+   },
+   {
+    "filipino": "Tatlo",
+    "english": "three"
+   },
+   {
+    "filipino": "Apat",
+    "english": "four"
+   }
+  ],
+  "category": "Numbers",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w056",
+  "filipino": "dalawa",
+  "english": "two",
+  "definition": "The number 2.",
+  "exampleFilipino": "Dalawa ang kapatid ko.",
+  "exampleEnglish": "I have two siblings.",
+  "pronunciation": "dah-lah-WAH",
+  "syllables": [
+   "da",
+   "la",
+   "wa"
+  ],
+  "related": [
+   {
+    "filipino": "Tatlo",
+    "english": "three"
+   },
+   {
+    "filipino": "Apat",
+    "english": "four"
+   },
+   {
+    "filipino": "Lima",
+    "english": "five"
+   }
+  ],
+  "category": "Numbers",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w057",
+  "filipino": "tatlo",
+  "english": "three",
+  "definition": "The number 3.",
+  "exampleFilipino": "Tatlo ang aklat sa mesa.",
+  "exampleEnglish": "There are three books on the table.",
+  "pronunciation": "taht-LOH",
+  "syllables": [
+   "tat",
+   "lo"
+  ],
+  "related": [
+   {
+    "filipino": "Apat",
+    "english": "four"
+   },
+   {
+    "filipino": "Lima",
+    "english": "five"
+   },
+   {
+    "filipino": "Anim",
+    "english": "six"
+   }
+  ],
+  "category": "Numbers",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w058",
+  "filipino": "apat",
+  "english": "four",
+  "definition": "The number 4.",
+  "exampleFilipino": "Apat na bata ang naglalaro.",
+  "exampleEnglish": "Four children are playing.",
+  "pronunciation": "ah-PAHT",
+  "syllables": [
+   "a",
+   "pat"
+  ],
+  "related": [
+   {
+    "filipino": "Lima",
+    "english": "five"
+   },
+   {
+    "filipino": "Anim",
+    "english": "six"
+   },
+   {
+    "filipino": "Pito",
+    "english": "seven"
+   }
+  ],
+  "category": "Numbers",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w059",
+  "filipino": "lima",
+  "english": "five",
+  "definition": "The number 5.",
+  "exampleFilipino": "Lima kami sa bahay.",
+  "exampleEnglish": "There are five of us at home.",
+  "pronunciation": "lee-MAH",
+  "syllables": [
+   "li",
+   "ma"
+  ],
+  "related": [
+   {
+    "filipino": "Anim",
+    "english": "six"
+   },
+   {
+    "filipino": "Pito",
+    "english": "seven"
+   },
+   {
+    "filipino": "Walo",
+    "english": "eight"
+   }
+  ],
+  "category": "Numbers",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w060",
+  "filipino": "anim",
+  "english": "six",
+  "definition": "The number 6.",
+  "exampleFilipino": "Anim na buwan na kaming magkaibigan.",
+  "exampleEnglish": "We have been friends for six months.",
+  "pronunciation": "AH-neem",
+  "syllables": [
+   "a",
+   "nim"
+  ],
+  "related": [
+   {
+    "filipino": "Pito",
+    "english": "seven"
+   },
+   {
+    "filipino": "Walo",
+    "english": "eight"
+   },
+   {
+    "filipino": "Siyam",
+    "english": "nine"
+   }
+  ],
+  "category": "Numbers",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w061",
+  "filipino": "pito",
+  "english": "seven",
+  "definition": "The number 7.",
+  "exampleFilipino": "Pito ang araw sa isang linggo.",
+  "exampleEnglish": "There are seven days in a week.",
+  "pronunciation": "pee-TOH",
+  "syllables": [
+   "pi",
+   "to"
+  ],
+  "related": [
+   {
+    "filipino": "Walo",
+    "english": "eight"
+   },
+   {
+    "filipino": "Siyam",
+    "english": "nine"
+   },
+   {
+    "filipino": "Sampu",
+    "english": "ten"
+   }
+  ],
+  "category": "Numbers",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w062",
+  "filipino": "walo",
+  "english": "eight",
+  "definition": "The number 8.",
+  "exampleFilipino": "Walo ang upuan sa silid.",
+  "exampleEnglish": "There are eight chairs in the room.",
+  "pronunciation": "wah-LOH",
+  "syllables": [
+   "wa",
+   "lo"
+  ],
+  "related": [
+   {
+    "filipino": "Siyam",
+    "english": "nine"
+   },
+   {
+    "filipino": "Sampu",
+    "english": "ten"
+   },
+   {
+    "filipino": "Isa",
+    "english": "one"
+   }
+  ],
+  "category": "Numbers",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w063",
+  "filipino": "siyam",
+  "english": "nine",
+  "definition": "The number 9.",
+  "exampleFilipino": "Siyam na oras akong natulog.",
+  "exampleEnglish": "I slept for nine hours.",
+  "pronunciation": "see-YAHM",
+  "syllables": [
+   "si",
+   "yam"
+  ],
+  "related": [
+   {
+    "filipino": "Sampu",
+    "english": "ten"
+   },
+   {
+    "filipino": "Isa",
+    "english": "one"
+   },
+   {
+    "filipino": "Dalawa",
+    "english": "two"
+   }
+  ],
+  "category": "Numbers",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w064",
+  "filipino": "sampu",
+  "english": "ten",
+  "definition": "The number 10.",
+  "exampleFilipino": "Sampu kami sa klase.",
+  "exampleEnglish": "There are ten of us in the class.",
+  "pronunciation": "sahm-POO",
+  "syllables": [
+   "sam",
+   "pu"
+  ],
+  "related": [
+   {
+    "filipino": "Isa",
+    "english": "one"
+   },
+   {
+    "filipino": "Dalawa",
+    "english": "two"
+   },
+   {
+    "filipino": "Tatlo",
+    "english": "three"
+   }
+  ],
+  "category": "Numbers",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w065",
+  "filipino": "pula",
+  "english": "red",
+  "definition": "The color of blood or a ripe tomato.",
+  "exampleFilipino": "Pula ang kulay ng mansanas.",
+  "exampleEnglish": "The apple is red.",
+  "pronunciation": "poo-LAH",
+  "syllables": [
+   "pu",
+   "la"
+  ],
+  "related": [
+   {
+    "filipino": "Asul",
+    "english": "blue"
+   },
+   {
+    "filipino": "Dilaw",
+    "english": "yellow"
+   },
+   {
+    "filipino": "Berde",
+    "english": "green"
+   }
+  ],
+  "category": "Colors",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w066",
+  "filipino": "asul",
+  "english": "blue",
+  "definition": "The color of the sky on a clear day.",
+  "exampleFilipino": "Ang langit ay asul.",
+  "exampleEnglish": "The sky is blue.",
+  "pronunciation": "ah-SOOL",
+  "syllables": [
+   "a",
+   "sul"
+  ],
+  "related": [
+   {
+    "filipino": "Dilaw",
+    "english": "yellow"
+   },
+   {
+    "filipino": "Berde",
+    "english": "green"
+   },
+   {
+    "filipino": "Puti",
+    "english": "white"
+   }
+  ],
+  "category": "Colors",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w067",
+  "filipino": "dilaw",
+  "english": "yellow",
+  "definition": "The color of the sun or a ripe banana.",
+  "exampleFilipino": "Dilaw ang araw sa larawan.",
+  "exampleEnglish": "The sun in the picture is yellow.",
+  "pronunciation": "dee-LOW",
+  "syllables": [
+   "di",
+   "law"
+  ],
+  "related": [
+   {
+    "filipino": "Berde",
+    "english": "green"
+   },
+   {
+    "filipino": "Puti",
+    "english": "white"
+   },
+   {
+    "filipino": "Itim",
+    "english": "black"
+   }
+  ],
+  "category": "Colors",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w068",
+  "filipino": "berde",
+  "english": "green",
+  "definition": "The color of leaves and grass.",
+  "exampleFilipino": "Berde ang mga dahon.",
+  "exampleEnglish": "The leaves are green.",
+  "pronunciation": "BEHR-deh",
+  "syllables": [
+   "ber",
+   "de"
+  ],
+  "related": [
+   {
+    "filipino": "Puti",
+    "english": "white"
+   },
+   {
+    "filipino": "Itim",
+    "english": "black"
+   },
+   {
+    "filipino": "Kayumanggi",
+    "english": "brown"
+   }
+  ],
+  "category": "Colors",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w069",
+  "filipino": "puti",
+  "english": "white",
+  "definition": "The color of milk or snow.",
+  "exampleFilipino": "Puti ang damit niya.",
+  "exampleEnglish": "His or her clothes are white.",
+  "pronunciation": "poo-TEE",
+  "syllables": [
+   "pu",
+   "ti"
+  ],
+  "related": [
+   {
+    "filipino": "Itim",
+    "english": "black"
+   },
+   {
+    "filipino": "Kayumanggi",
+    "english": "brown"
+   },
+   {
+    "filipino": "Kahel",
+    "english": "orange"
+   }
+  ],
+  "category": "Colors",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w070",
+  "filipino": "itim",
+  "english": "black",
+  "definition": "The color of the night sky.",
+  "exampleFilipino": "Itim ang pusa ko.",
+  "exampleEnglish": "My cat is black.",
+  "pronunciation": "EE-teem",
+  "syllables": [
+   "i",
+   "tim"
+  ],
+  "related": [
+   {
+    "filipino": "Kayumanggi",
+    "english": "brown"
+   },
+   {
+    "filipino": "Kahel",
+    "english": "orange"
+   },
+   {
+    "filipino": "Pula",
+    "english": "red"
+   }
+  ],
+  "category": "Colors",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w071",
+  "filipino": "kayumanggi",
+  "english": "brown",
+  "definition": "The color of soil or chocolate.",
+  "exampleFilipino": "Kayumanggi ang kulay ng lupa.",
+  "exampleEnglish": "The color of the soil is brown.",
+  "pronunciation": "kah-yoo-MAHNG-gee",
+  "syllables": [
+   "ka",
+   "yu",
+   "mang",
+   "gi"
+  ],
+  "usage": "'Kayumanggi' also describes the warm brown skin tone of many Filipinos.",
+  "related": [
+   {
+    "filipino": "Kahel",
+    "english": "orange"
+   },
+   {
+    "filipino": "Pula",
+    "english": "red"
+   },
+   {
+    "filipino": "Asul",
+    "english": "blue"
+   }
+  ],
+  "category": "Colors",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w072",
+  "filipino": "kahel",
+  "english": "orange",
+  "definition": "The color of a ripe orange.",
+  "exampleFilipino": "Kahel ang paborito niyang kulay.",
+  "exampleEnglish": "Orange is his or her favorite color.",
+  "pronunciation": "kah-HEHL",
+  "syllables": [
+   "ka",
+   "hel"
+  ],
+  "usage": "'Kahel' is the color orange. It is also the word for the orange fruit.",
+  "related": [
+   {
+    "filipino": "Pula",
+    "english": "red"
+   },
+   {
+    "filipino": "Asul",
+    "english": "blue"
+   },
+   {
+    "filipino": "Dilaw",
+    "english": "yellow"
+   }
+  ],
+  "category": "Colors",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w073",
+  "filipino": "aso",
+  "english": "dog",
+  "definition": "A common pet that barks.",
+  "exampleFilipino": "Mahilig maglaro ang aso ko.",
+  "exampleEnglish": "My dog loves to play.",
+  "pronunciation": "AH-soh",
+  "syllables": [
+   "a",
+   "so"
+  ],
+  "related": [
+   {
+    "filipino": "Pusa",
+    "english": "cat"
+   },
+   {
+    "filipino": "Ibon",
+    "english": "bird"
+   },
+   {
+    "filipino": "Baka",
+    "english": "cow"
+   }
+  ],
+  "category": "Animals",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w074",
+  "filipino": "pusa",
+  "english": "cat",
+  "definition": "A small pet that says meow.",
+  "exampleFilipino": "Natutulog ang pusa sa upuan.",
+  "exampleEnglish": "The cat is sleeping on the chair.",
+  "pronunciation": "POO-sah",
+  "syllables": [
+   "pu",
+   "sa"
+  ],
+  "related": [
+   {
+    "filipino": "Ibon",
+    "english": "bird"
+   },
+   {
+    "filipino": "Baka",
+    "english": "cow"
+   },
+   {
+    "filipino": "Kabayo",
+    "english": "horse"
+   }
+  ],
+  "category": "Animals",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w075",
+  "filipino": "ibon",
+  "english": "bird",
+  "definition": "An animal with wings and feathers that can fly.",
+  "exampleFilipino": "Umaawit ang ibon sa puno.",
+  "exampleEnglish": "The bird is singing in the tree.",
+  "pronunciation": "ee-BOHN",
+  "syllables": [
+   "i",
+   "bon"
+  ],
+  "related": [
+   {
+    "filipino": "Baka",
+    "english": "cow"
+   },
+   {
+    "filipino": "Kabayo",
+    "english": "horse"
+   },
+   {
+    "filipino": "Baboy",
+    "english": "pig"
+   }
+  ],
+  "category": "Animals",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w076",
+  "filipino": "baka",
+  "english": "cow",
+  "definition": "A large farm animal that gives milk.",
+  "exampleFilipino": "Nasa bukid ang baka.",
+  "exampleEnglish": "The cow is in the field.",
+  "pronunciation": "BAH-kah",
+  "syllables": [
+   "ba",
+   "ka"
+  ],
+  "usage": "'Baka' also means 'maybe', as in 'Baka umulan' (It might rain). The sentence tells you which meaning is used.",
+  "related": [
+   {
+    "filipino": "Kabayo",
+    "english": "horse"
+   },
+   {
+    "filipino": "Baboy",
+    "english": "pig"
+   },
+   {
+    "filipino": "Manok",
+    "english": "chicken"
+   }
+  ],
+  "category": "Animals",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w077",
+  "filipino": "kabayo",
+  "english": "horse",
+  "definition": "An animal that people can ride.",
+  "exampleFilipino": "Mabilis tumakbo ang kabayo.",
+  "exampleEnglish": "The horse runs fast.",
+  "pronunciation": "kah-BAH-yoh",
+  "syllables": [
+   "ka",
+   "ba",
+   "yo"
+  ],
+  "related": [
+   {
+    "filipino": "Baboy",
+    "english": "pig"
+   },
+   {
+    "filipino": "Manok",
+    "english": "chicken"
+   },
+   {
+    "filipino": "Kambing",
+    "english": "goat"
+   }
+  ],
+  "category": "Animals",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w078",
+  "filipino": "baboy",
+  "english": "pig",
+  "definition": "A farm animal raised for its meat.",
+  "exampleFilipino": "Malaki ang baboy.",
+  "exampleEnglish": "The pig is big.",
+  "pronunciation": "BAH-boy",
+  "syllables": [
+   "ba",
+   "boy"
+  ],
+  "related": [
+   {
+    "filipino": "Manok",
+    "english": "chicken"
+   },
+   {
+    "filipino": "Kambing",
+    "english": "goat"
+   },
+   {
+    "filipino": "Daga",
+    "english": "rat / mouse"
+   }
+  ],
+  "category": "Animals",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w079",
+  "filipino": "manok",
+  "english": "chicken",
+  "definition": "A farm bird raised for eggs and meat.",
+  "exampleFilipino": "Nagluto si Nanay ng manok.",
+  "exampleEnglish": "Mother cooked chicken.",
+  "pronunciation": "MAH-nohk",
+  "syllables": [
+   "ma",
+   "nok"
+  ],
+  "related": [
+   {
+    "filipino": "Kambing",
+    "english": "goat"
+   },
+   {
+    "filipino": "Daga",
+    "english": "rat / mouse"
+   },
+   {
+    "filipino": "Kalabaw",
+    "english": "carabao"
+   }
+  ],
+  "category": "Animals",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w080",
+  "filipino": "kambing",
+  "english": "goat",
+  "definition": "A farm animal with horns.",
+  "exampleFilipino": "Kumakain ng damo ang kambing.",
+  "exampleEnglish": "The goat is eating grass.",
+  "pronunciation": "KAHM-beeng",
+  "syllables": [
+   "kam",
+   "bing"
+  ],
+  "related": [
+   {
+    "filipino": "Daga",
+    "english": "rat / mouse"
+   },
+   {
+    "filipino": "Kalabaw",
+    "english": "carabao"
+   },
+   {
+    "filipino": "Aso",
+    "english": "dog"
+   }
+  ],
+  "category": "Animals",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w081",
+  "filipino": "daga",
+  "english": "rat / mouse",
+  "definition": "A small animal with a long tail.",
+  "exampleFilipino": "Natakot ako sa daga.",
+  "exampleEnglish": "I was afraid of the rat.",
+  "pronunciation": "DAH-gah",
+  "syllables": [
+   "da",
+   "ga"
+  ],
+  "related": [
+   {
+    "filipino": "Kalabaw",
+    "english": "carabao"
+   },
+   {
+    "filipino": "Aso",
+    "english": "dog"
+   },
+   {
+    "filipino": "Pusa",
+    "english": "cat"
+   }
+  ],
+  "category": "Animals",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w082",
+  "filipino": "kalabaw",
+  "english": "carabao",
+  "definition": "A strong farm animal and the national animal of the Philippines.",
+  "exampleFilipino": "Tinutulungan ng kalabaw ang magsasaka.",
+  "exampleEnglish": "The carabao helps the farmer.",
+  "pronunciation": "kah-LAH-bow",
+  "syllables": [
+   "ka",
+   "la",
+   "baw"
+  ],
+  "related": [
+   {
+    "filipino": "Aso",
+    "english": "dog"
+   },
+   {
+    "filipino": "Pusa",
+    "english": "cat"
+   },
+   {
+    "filipino": "Ibon",
+    "english": "bird"
+   }
+  ],
+  "category": "Animals",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w083",
+  "filipino": "ulo",
+  "english": "head",
+  "definition": "The top part of the body.",
+  "exampleFilipino": "Masakit ang ulo ko.",
+  "exampleEnglish": "My head hurts.",
+  "pronunciation": "OO-loh",
+  "syllables": [
+   "u",
+   "lo"
+  ],
+  "related": [
+   {
+    "filipino": "Buhok",
+    "english": "hair"
+   },
+   {
+    "filipino": "Mata",
+    "english": "eye"
+   },
+   {
+    "filipino": "Ilong",
+    "english": "nose"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w084",
+  "filipino": "buhok",
+  "english": "hair",
+  "definition": "The strands that grow on the head.",
+  "exampleFilipino": "Mahaba ang buhok ni Ate.",
+  "exampleEnglish": "Ate's hair is long.",
+  "pronunciation": "BOO-hohk",
+  "syllables": [
+   "bu",
+   "hok"
+  ],
+  "related": [
+   {
+    "filipino": "Mata",
+    "english": "eye"
+   },
+   {
+    "filipino": "Ilong",
+    "english": "nose"
+   },
+   {
+    "filipino": "Bibig",
+    "english": "mouth"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w085",
+  "filipino": "mata",
+  "english": "eye",
+  "definition": "The body part used for seeing.",
+  "exampleFilipino": "Malaki ang mata ng pusa.",
+  "exampleEnglish": "The cat's eyes are big.",
+  "pronunciation": "MAH-tah",
+  "syllables": [
+   "ma",
+   "ta"
+  ],
+  "related": [
+   {
+    "filipino": "Ilong",
+    "english": "nose"
+   },
+   {
+    "filipino": "Bibig",
+    "english": "mouth"
+   },
+   {
+    "filipino": "Tainga",
+    "english": "ear"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w086",
+  "filipino": "ilong",
+  "english": "nose",
+  "definition": "The body part used for smelling.",
+  "exampleFilipino": "Pula ang ilong niya.",
+  "exampleEnglish": "His or her nose is red.",
+  "pronunciation": "EE-lohng",
+  "syllables": [
+   "i",
+   "long"
+  ],
+  "related": [
+   {
+    "filipino": "Bibig",
+    "english": "mouth"
+   },
+   {
+    "filipino": "Tainga",
+    "english": "ear"
+   },
+   {
+    "filipino": "Kamay",
+    "english": "hand"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w087",
+  "filipino": "bibig",
+  "english": "mouth",
+  "definition": "The body part used for eating and speaking.",
+  "exampleFilipino": "Buksan mo ang bibig mo.",
+  "exampleEnglish": "Open your mouth.",
+  "pronunciation": "BEE-beeg",
+  "syllables": [
+   "bi",
+   "big"
+  ],
+  "related": [
+   {
+    "filipino": "Tainga",
+    "english": "ear"
+   },
+   {
+    "filipino": "Kamay",
+    "english": "hand"
+   },
+   {
+    "filipino": "Paa",
+    "english": "foot"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w088",
+  "filipino": "tainga",
+  "english": "ear",
+  "definition": "The body part used for hearing.",
+  "exampleFilipino": "Malinis ang tainga ko.",
+  "exampleEnglish": "My ears are clean.",
+  "pronunciation": "tah-EE-ngah",
+  "syllables": [
+   "ta",
+   "i",
+   "nga"
+  ],
+  "related": [
+   {
+    "filipino": "Kamay",
+    "english": "hand"
+   },
+   {
+    "filipino": "Paa",
+    "english": "foot"
+   },
+   {
+    "filipino": "Tiyan",
+    "english": "stomach"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w089",
+  "filipino": "kamay",
+  "english": "hand",
+  "definition": "The body part at the end of the arm.",
+  "exampleFilipino": "Hugasan mo ang kamay mo.",
+  "exampleEnglish": "Wash your hands.",
+  "pronunciation": "kah-MIGH",
+  "syllables": [
+   "ka",
+   "may"
+  ],
+  "related": [
+   {
+    "filipino": "Paa",
+    "english": "foot"
+   },
+   {
+    "filipino": "Tiyan",
+    "english": "stomach"
+   },
+   {
+    "filipino": "Puso",
+    "english": "heart"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w090",
+  "filipino": "paa",
+  "english": "foot",
+  "definition": "The body part used for standing and walking.",
+  "exampleFilipino": "Masakit ang paa ko.",
+  "exampleEnglish": "My foot hurts.",
+  "pronunciation": "pah-AH",
+  "syllables": [
+   "pa",
+   "a"
+  ],
+  "related": [
+   {
+    "filipino": "Tiyan",
+    "english": "stomach"
+   },
+   {
+    "filipino": "Puso",
+    "english": "heart"
+   },
+   {
+    "filipino": "Ngipin",
+    "english": "tooth"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w091",
+  "filipino": "tiyan",
+  "english": "stomach",
+  "definition": "The part of the body where food goes.",
+  "exampleFilipino": "Masakit ang tiyan ko.",
+  "exampleEnglish": "My stomach hurts.",
+  "pronunciation": "tee-YAHN",
+  "syllables": [
+   "ti",
+   "yan"
+  ],
+  "related": [
+   {
+    "filipino": "Puso",
+    "english": "heart"
+   },
+   {
+    "filipino": "Ngipin",
+    "english": "tooth"
+   },
+   {
+    "filipino": "Daliri",
+    "english": "finger"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w092",
+  "filipino": "puso",
+  "english": "heart",
+  "definition": "The organ that pumps blood. It is also a symbol of love.",
+  "exampleFilipino": "Mabilis ang tibok ng puso ko.",
+  "exampleEnglish": "My heart is beating fast.",
+  "pronunciation": "POO-soh",
+  "syllables": [
+   "pu",
+   "so"
+  ],
+  "related": [
+   {
+    "filipino": "Ngipin",
+    "english": "tooth"
+   },
+   {
+    "filipino": "Daliri",
+    "english": "finger"
+   },
+   {
+    "filipino": "Ulo",
+    "english": "head"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w093",
+  "filipino": "ngipin",
+  "english": "tooth",
+  "definition": "A hard white part of the mouth used for chewing.",
+  "exampleFilipino": "Magsipilyo ka ng ngipin.",
+  "exampleEnglish": "Brush your teeth.",
+  "pronunciation": "ngee-PEEN",
+  "syllables": [
+   "ngi",
+   "pin"
+  ],
+  "usage": "Filipino nouns do not change for plural, so 'ngipin' can mean one tooth or teeth. Add 'mga' to show many.",
+  "related": [
+   {
+    "filipino": "Daliri",
+    "english": "finger"
+   },
+   {
+    "filipino": "Ulo",
+    "english": "head"
+   },
+   {
+    "filipino": "Buhok",
+    "english": "hair"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w094",
+  "filipino": "daliri",
+  "english": "finger",
+  "definition": "One of the parts at the end of the hand.",
+  "exampleFilipino": "May sampung daliri ako.",
+  "exampleEnglish": "I have ten fingers.",
+  "pronunciation": "dah-LEE-ree",
+  "syllables": [
+   "da",
+   "li",
+   "ri"
+  ],
+  "related": [
+   {
+    "filipino": "Ulo",
+    "english": "head"
+   },
+   {
+    "filipino": "Buhok",
+    "english": "hair"
+   },
+   {
+    "filipino": "Mata",
+    "english": "eye"
+   }
+  ],
+  "category": "Body Parts",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w095",
+  "filipino": "araw",
+  "english": "day / sun",
+  "definition": "A period of 24 hours, or the sun in the sky.",
+  "exampleFilipino": "Maganda ang araw ngayon.",
+  "exampleEnglish": "It is a beautiful day today.",
+  "pronunciation": "AH-row",
+  "syllables": [
+   "a",
+   "raw"
+  ],
+  "usage": "'Araw' means both 'day' and 'sun'. The sentence tells you which one is meant.",
+  "related": [
+   {
+    "filipino": "Umaga",
+    "english": "morning"
+   },
+   {
+    "filipino": "Tanghali",
+    "english": "noon"
+   },
+   {
+    "filipino": "Hapon",
+    "english": "afternoon"
+   }
+  ],
+  "category": "Time and Days",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w096",
+  "filipino": "umaga",
+  "english": "morning",
+  "definition": "The early part of the day.",
+  "exampleFilipino": "Maaga akong gumigising tuwing umaga.",
+  "exampleEnglish": "I wake up early every morning.",
+  "pronunciation": "oo-MAH-gah",
+  "syllables": [
+   "u",
+   "ma",
+   "ga"
+  ],
+  "related": [
+   {
+    "filipino": "Tanghali",
+    "english": "noon"
+   },
+   {
+    "filipino": "Hapon",
+    "english": "afternoon"
+   },
+   {
+    "filipino": "Gabi",
+    "english": "night / evening"
+   }
+  ],
+  "category": "Time and Days",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w097",
+  "filipino": "tanghali",
+  "english": "noon",
+  "definition": "The middle of the day, around twelve o'clock.",
+  "exampleFilipino": "Mainit tuwing tanghali.",
+  "exampleEnglish": "It is hot at noon.",
+  "pronunciation": "tahng-HAH-lee",
+  "syllables": [
+   "tang",
+   "ha",
+   "li"
+  ],
+  "related": [
+   {
+    "filipino": "Hapon",
+    "english": "afternoon"
+   },
+   {
+    "filipino": "Gabi",
+    "english": "night / evening"
+   },
+   {
+    "filipino": "Linggo",
+    "english": "week / Sunday"
+   }
+  ],
+  "category": "Time and Days",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w098",
+  "filipino": "hapon",
+  "english": "afternoon",
+  "definition": "The time between noon and evening.",
+  "exampleFilipino": "Naglalaro kami sa hapon.",
+  "exampleEnglish": "We play in the afternoon.",
+  "pronunciation": "HAH-pohn",
+  "syllables": [
+   "ha",
+   "pon"
+  ],
+  "related": [
+   {
+    "filipino": "Gabi",
+    "english": "night / evening"
+   },
+   {
+    "filipino": "Linggo",
+    "english": "week / Sunday"
+   },
+   {
+    "filipino": "Buwan",
+    "english": "month / moon"
+   }
+  ],
+  "category": "Time and Days",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w099",
+  "filipino": "gabi",
+  "english": "night / evening",
+  "definition": "The time when it is dark.",
+  "exampleFilipino": "Natutulog ako tuwing gabi.",
+  "exampleEnglish": "I sleep every night.",
+  "pronunciation": "gah-BEE",
+  "syllables": [
+   "ga",
+   "bi"
+  ],
+  "related": [
+   {
+    "filipino": "Linggo",
+    "english": "week / Sunday"
+   },
+   {
+    "filipino": "Buwan",
+    "english": "month / moon"
+   },
+   {
+    "filipino": "Taon",
+    "english": "year"
+   }
+  ],
+  "category": "Time and Days",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w100",
+  "filipino": "linggo",
+  "english": "week / Sunday",
+  "definition": "A period of seven days. It is also the name of Sunday.",
+  "exampleFilipino": "Isang linggo akong nagpahinga.",
+  "exampleEnglish": "I rested for one week.",
+  "pronunciation": "LEENG-goh",
+  "syllables": [
+   "ling",
+   "go"
+  ],
+  "usage": "'Linggo' means both 'week' and 'Sunday'. The sentence tells you which one is meant.",
+  "related": [
+   {
+    "filipino": "Buwan",
+    "english": "month / moon"
+   },
+   {
+    "filipino": "Taon",
+    "english": "year"
+   },
+   {
+    "filipino": "Oras",
+    "english": "time / hour"
+   }
+  ],
+  "category": "Time and Days",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w101",
+  "filipino": "buwan",
+  "english": "month / moon",
+  "definition": "A period of about thirty days. It is also the moon.",
+  "exampleFilipino": "Maliwanag ang buwan ngayong gabi.",
+  "exampleEnglish": "The moon is bright tonight.",
+  "pronunciation": "BOO-wahn",
+  "syllables": [
+   "bu",
+   "wan"
+  ],
+  "usage": "'Buwan' means both 'month' and 'moon'. The sentence tells you which one is meant.",
+  "related": [
+   {
+    "filipino": "Taon",
+    "english": "year"
+   },
+   {
+    "filipino": "Oras",
+    "english": "time / hour"
+   },
+   {
+    "filipino": "Araw",
+    "english": "day / sun"
+   }
+  ],
+  "category": "Time and Days",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w102",
+  "filipino": "taon",
+  "english": "year",
+  "definition": "A period of twelve months.",
+  "exampleFilipino": "Masaya kami tuwing Bagong Taon.",
+  "exampleEnglish": "We are happy every New Year.",
+  "pronunciation": "tah-OHN",
+  "syllables": [
+   "ta",
+   "on"
+  ],
+  "related": [
+   {
+    "filipino": "Oras",
+    "english": "time / hour"
+   },
+   {
+    "filipino": "Araw",
+    "english": "day / sun"
+   },
+   {
+    "filipino": "Umaga",
+    "english": "morning"
+   }
+  ],
+  "category": "Time and Days",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w103",
+  "filipino": "oras",
+  "english": "time / hour",
+  "definition": "A period of sixty minutes, or time in general.",
+  "exampleFilipino": "Anong oras na?",
+  "exampleEnglish": "What time is it now?",
+  "pronunciation": "OH-rahs",
+  "syllables": [
+   "o",
+   "ras"
+  ],
+  "related": [
+   {
+    "filipino": "Araw",
+    "english": "day / sun"
+   },
+   {
+    "filipino": "Umaga",
+    "english": "morning"
+   },
+   {
+    "filipino": "Tanghali",
+    "english": "noon"
+   }
+  ],
+  "category": "Time and Days",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w104",
+  "filipino": "ulan",
+  "english": "rain",
+  "definition": "Water that falls from the clouds.",
+  "exampleFilipino": "Malakas ang ulan ngayon.",
+  "exampleEnglish": "The rain is heavy today.",
+  "pronunciation": "OO-lahn",
+  "syllables": [
+   "u",
+   "lan"
+  ],
+  "related": [
+   {
+    "filipino": "Hangin",
+    "english": "wind"
+   },
+   {
+    "filipino": "Bundok",
+    "english": "mountain"
+   },
+   {
+    "filipino": "Dagat",
+    "english": "sea"
+   }
+  ],
+  "category": "Nature and Weather",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w105",
+  "filipino": "hangin",
+  "english": "wind",
+  "definition": "Air that moves.",
+  "exampleFilipino": "Malakas ang hangin sa dagat.",
+  "exampleEnglish": "The wind is strong at the sea.",
+  "pronunciation": "HAH-ngeen",
+  "syllables": [
+   "ha",
+   "ngin"
+  ],
+  "related": [
+   {
+    "filipino": "Bundok",
+    "english": "mountain"
+   },
+   {
+    "filipino": "Dagat",
+    "english": "sea"
+   },
+   {
+    "filipino": "Ilog",
+    "english": "river"
+   }
+  ],
+  "category": "Nature and Weather",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w106",
+  "filipino": "bundok",
+  "english": "mountain",
+  "definition": "A very high piece of land.",
+  "exampleFilipino": "Mataas ang bundok na iyon.",
+  "exampleEnglish": "That mountain is high.",
+  "pronunciation": "BOON-dohk",
+  "syllables": [
+   "bun",
+   "dok"
+  ],
+  "related": [
+   {
+    "filipino": "Dagat",
+    "english": "sea"
+   },
+   {
+    "filipino": "Ilog",
+    "english": "river"
+   },
+   {
+    "filipino": "Puno",
+    "english": "tree"
+   }
+  ],
+  "category": "Nature and Weather",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w107",
+  "filipino": "dagat",
+  "english": "sea",
+  "definition": "A large body of salt water.",
+  "exampleFilipino": "Malalim ang dagat.",
+  "exampleEnglish": "The sea is deep.",
+  "pronunciation": "DAH-gaht",
+  "syllables": [
+   "da",
+   "gat"
+  ],
+  "related": [
+   {
+    "filipino": "Ilog",
+    "english": "river"
+   },
+   {
+    "filipino": "Puno",
+    "english": "tree"
+   },
+   {
+    "filipino": "Bulaklak",
+    "english": "flower"
+   }
+  ],
+  "category": "Nature and Weather",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w108",
+  "filipino": "ilog",
+  "english": "river",
+  "definition": "A long stream of water that flows to the sea.",
+  "exampleFilipino": "Malinis ang ilog sa probinsya.",
+  "exampleEnglish": "The river in the province is clean.",
+  "pronunciation": "EE-lohg",
+  "syllables": [
+   "i",
+   "log"
+  ],
+  "related": [
+   {
+    "filipino": "Puno",
+    "english": "tree"
+   },
+   {
+    "filipino": "Bulaklak",
+    "english": "flower"
+   },
+   {
+    "filipino": "Langit",
+    "english": "sky"
+   }
+  ],
+  "category": "Nature and Weather",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w109",
+  "filipino": "puno",
+  "english": "tree",
+  "definition": "A tall plant with a trunk and branches.",
+  "exampleFilipino": "Malaki ang puno sa parke.",
+  "exampleEnglish": "The tree in the park is big.",
+  "pronunciation": "POO-noh",
+  "syllables": [
+   "pu",
+   "no"
+  ],
+  "usage": "'Puno' also means 'full', said with a different stress, as in 'Puno ang baso' (The glass is full).",
+  "related": [
+   {
+    "filipino": "Bulaklak",
+    "english": "flower"
+   },
+   {
+    "filipino": "Langit",
+    "english": "sky"
+   },
+   {
+    "filipino": "Bituin",
+    "english": "star"
+   }
+  ],
+  "category": "Nature and Weather",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w110",
+  "filipino": "bulaklak",
+  "english": "flower",
+  "definition": "The colorful part of a plant.",
+  "exampleFilipino": "Mabango ang bulaklak.",
+  "exampleEnglish": "The flower smells nice.",
+  "pronunciation": "boo-LAHK-lahk",
+  "syllables": [
+   "bu",
+   "lak",
+   "lak"
+  ],
+  "related": [
+   {
+    "filipino": "Langit",
+    "english": "sky"
+   },
+   {
+    "filipino": "Bituin",
+    "english": "star"
+   },
+   {
+    "filipino": "Lupa",
+    "english": "soil / land"
+   }
+  ],
+  "category": "Nature and Weather",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w111",
+  "filipino": "langit",
+  "english": "sky",
+  "definition": "The space above the Earth.",
+  "exampleFilipino": "Asul ang langit ngayon.",
+  "exampleEnglish": "The sky is blue today.",
+  "pronunciation": "LAH-ngeet",
+  "syllables": [
+   "la",
+   "ngit"
+  ],
+  "usage": "'Langit' can also mean heaven, depending on the sentence.",
+  "related": [
+   {
+    "filipino": "Bituin",
+    "english": "star"
+   },
+   {
+    "filipino": "Lupa",
+    "english": "soil / land"
+   },
+   {
+    "filipino": "Ulan",
+    "english": "rain"
+   }
+  ],
+  "category": "Nature and Weather",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w112",
+  "filipino": "bituin",
+  "english": "star",
+  "definition": "A bright light in the night sky.",
+  "exampleFilipino": "Maraming bituin sa langit.",
+  "exampleEnglish": "There are many stars in the sky.",
+  "pronunciation": "bee-too-EEN",
+  "syllables": [
+   "bi",
+   "tu",
+   "in"
+  ],
+  "related": [
+   {
+    "filipino": "Lupa",
+    "english": "soil / land"
+   },
+   {
+    "filipino": "Ulan",
+    "english": "rain"
+   },
+   {
+    "filipino": "Hangin",
+    "english": "wind"
+   }
+  ],
+  "category": "Nature and Weather",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w113",
+  "filipino": "lupa",
+  "english": "soil / land",
+  "definition": "The ground where plants grow.",
+  "exampleFilipino": "Basa ang lupa pagkatapos ng ulan.",
+  "exampleEnglish": "The soil is wet after the rain.",
+  "pronunciation": "LOO-pah",
+  "syllables": [
+   "lu",
+   "pa"
+  ],
+  "related": [
+   {
+    "filipino": "Ulan",
+    "english": "rain"
+   },
+   {
+    "filipino": "Hangin",
+    "english": "wind"
+   },
+   {
+    "filipino": "Bundok",
+    "english": "mountain"
+   }
+  ],
+  "category": "Nature and Weather",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w114",
+  "filipino": "kumain",
+  "english": "to eat (ate)",
+  "definition": "To take food into the mouth and swallow it.",
+  "exampleFilipino": "Kumain kami ng adobo kagabi.",
+  "exampleEnglish": "We ate adobo last night.",
+  "pronunciation": "koo-MAH-een",
+  "syllables": [
+   "ku",
+   "ma",
+   "in"
+  ],
+  "usage": "'Kumain' is the form for something already done. 'Kumakain' is happening now, and 'kakain' is for later.",
+  "related": [
+   {
+    "filipino": "Uminom",
+    "english": "to drink (drank)"
+   },
+   {
+    "filipino": "Matulog",
+    "english": "to sleep"
+   },
+   {
+    "filipino": "Maglaro",
+    "english": "to play"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w115",
+  "filipino": "uminom",
+  "english": "to drink (drank)",
+  "definition": "To take a liquid into the mouth and swallow it.",
+  "exampleFilipino": "Uminom siya ng gatas.",
+  "exampleEnglish": "He or she drank milk.",
+  "pronunciation": "oo-MEE-nohm",
+  "syllables": [
+   "u",
+   "mi",
+   "nom"
+  ],
+  "related": [
+   {
+    "filipino": "Matulog",
+    "english": "to sleep"
+   },
+   {
+    "filipino": "Maglaro",
+    "english": "to play"
+   },
+   {
+    "filipino": "Sumulat",
+    "english": "to write (wrote)"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w116",
+  "filipino": "matulog",
+  "english": "to sleep",
+  "definition": "To rest with the eyes closed.",
+  "exampleFilipino": "Gusto kong matulog.",
+  "exampleEnglish": "I want to sleep.",
+  "pronunciation": "mah-TOO-lohg",
+  "syllables": [
+   "ma",
+   "tu",
+   "log"
+  ],
+  "related": [
+   {
+    "filipino": "Maglaro",
+    "english": "to play"
+   },
+   {
+    "filipino": "Sumulat",
+    "english": "to write (wrote)"
+   },
+   {
+    "filipino": "Magbasa",
+    "english": "to read"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w117",
+  "filipino": "maglaro",
+  "english": "to play",
+  "definition": "To do something for fun.",
+  "exampleFilipino": "Gusto kong maglaro sa parke.",
+  "exampleEnglish": "I want to play at the park.",
+  "pronunciation": "mahg-LAH-roh",
+  "syllables": [
+   "mag",
+   "la",
+   "ro"
+  ],
+  "related": [
+   {
+    "filipino": "Sumulat",
+    "english": "to write (wrote)"
+   },
+   {
+    "filipino": "Magbasa",
+    "english": "to read"
+   },
+   {
+    "filipino": "Maglakad",
+    "english": "to walk"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w118",
+  "filipino": "sumulat",
+  "english": "to write (wrote)",
+  "definition": "To put words on paper.",
+  "exampleFilipino": "Sumulat siya ng liham.",
+  "exampleEnglish": "He or she wrote a letter.",
+  "pronunciation": "soo-MOO-laht",
+  "syllables": [
+   "su",
+   "mu",
+   "lat"
+  ],
+  "related": [
+   {
+    "filipino": "Magbasa",
+    "english": "to read"
+   },
+   {
+    "filipino": "Maglakad",
+    "english": "to walk"
+   },
+   {
+    "filipino": "Tumakbo",
+    "english": "to run (ran)"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w119",
+  "filipino": "magbasa",
+  "english": "to read",
+  "definition": "To look at words and understand them.",
+  "exampleFilipino": "Gusto kong magbasa ng aklat.",
+  "exampleEnglish": "I want to read a book.",
+  "pronunciation": "mahg-BAH-sah",
+  "syllables": [
+   "mag",
+   "ba",
+   "sa"
+  ],
+  "related": [
+   {
+    "filipino": "Maglakad",
+    "english": "to walk"
+   },
+   {
+    "filipino": "Tumakbo",
+    "english": "to run (ran)"
+   },
+   {
+    "filipino": "Magluto",
+    "english": "to cook"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w120",
+  "filipino": "maglakad",
+  "english": "to walk",
+  "definition": "To move on foot.",
+  "exampleFilipino": "Maglakad tayo papunta sa parke.",
+  "exampleEnglish": "Let's walk to the park.",
+  "pronunciation": "mahg-lah-KAHD",
+  "syllables": [
+   "mag",
+   "la",
+   "kad"
+  ],
+  "related": [
+   {
+    "filipino": "Tumakbo",
+    "english": "to run (ran)"
+   },
+   {
+    "filipino": "Magluto",
+    "english": "to cook"
+   },
+   {
+    "filipino": "Maligo",
+    "english": "to take a bath"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w121",
+  "filipino": "tumakbo",
+  "english": "to run (ran)",
+  "definition": "To move quickly on foot.",
+  "exampleFilipino": "Tumakbo ang bata sa parke.",
+  "exampleEnglish": "The child ran in the park.",
+  "pronunciation": "too-MAHK-boh",
+  "syllables": [
+   "tu",
+   "mak",
+   "bo"
+  ],
+  "related": [
+   {
+    "filipino": "Magluto",
+    "english": "to cook"
+   },
+   {
+    "filipino": "Maligo",
+    "english": "to take a bath"
+   },
+   {
+    "filipino": "Bumili",
+    "english": "to buy (bought)"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w122",
+  "filipino": "magluto",
+  "english": "to cook",
+  "definition": "To prepare food with heat.",
+  "exampleFilipino": "Gusto kong magluto ng adobo.",
+  "exampleEnglish": "I want to cook adobo.",
+  "pronunciation": "mahg-LOO-toh",
+  "syllables": [
+   "mag",
+   "lu",
+   "to"
+  ],
+  "related": [
+   {
+    "filipino": "Maligo",
+    "english": "to take a bath"
+   },
+   {
+    "filipino": "Bumili",
+    "english": "to buy (bought)"
+   },
+   {
+    "filipino": "Tumulong",
+    "english": "to help (helped)"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w123",
+  "filipino": "maligo",
+  "english": "to take a bath",
+  "definition": "To wash the body.",
+  "exampleFilipino": "Maligo ka na bago kumain.",
+  "exampleEnglish": "Take a bath before eating.",
+  "pronunciation": "mah-LEE-goh",
+  "syllables": [
+   "ma",
+   "li",
+   "go"
+  ],
+  "related": [
+   {
+    "filipino": "Bumili",
+    "english": "to buy (bought)"
+   },
+   {
+    "filipino": "Tumulong",
+    "english": "to help (helped)"
+   },
+   {
+    "filipino": "Kumanta",
+    "english": "to sing (sang)"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w124",
+  "filipino": "bumili",
+  "english": "to buy (bought)",
+  "definition": "To get something by paying money.",
+  "exampleFilipino": "Bumili si Nanay ng gulay.",
+  "exampleEnglish": "Mother bought vegetables.",
+  "pronunciation": "boo-mee-LEE",
+  "syllables": [
+   "bu",
+   "mi",
+   "li"
+  ],
+  "related": [
+   {
+    "filipino": "Tumulong",
+    "english": "to help (helped)"
+   },
+   {
+    "filipino": "Kumanta",
+    "english": "to sing (sang)"
+   },
+   {
+    "filipino": "Sumayaw",
+    "english": "to dance (danced)"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w125",
+  "filipino": "tumulong",
+  "english": "to help (helped)",
+  "definition": "To do something useful for someone.",
+  "exampleFilipino": "Tumulong si Kuya sa akin.",
+  "exampleEnglish": "Older brother helped me.",
+  "pronunciation": "too-moo-LOHNG",
+  "syllables": [
+   "tu",
+   "mu",
+   "long"
+  ],
+  "related": [
+   {
+    "filipino": "Kumanta",
+    "english": "to sing (sang)"
+   },
+   {
+    "filipino": "Sumayaw",
+    "english": "to dance (danced)"
+   },
+   {
+    "filipino": "Umuwi",
+    "english": "to go home (went home)"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w126",
+  "filipino": "kumanta",
+  "english": "to sing (sang)",
+  "definition": "To make music with the voice.",
+  "exampleFilipino": "Kumanta siya sa programa.",
+  "exampleEnglish": "He or she sang at the program.",
+  "pronunciation": "koo-MAHN-tah",
+  "syllables": [
+   "ku",
+   "man",
+   "ta"
+  ],
+  "related": [
+   {
+    "filipino": "Sumayaw",
+    "english": "to dance (danced)"
+   },
+   {
+    "filipino": "Umuwi",
+    "english": "to go home (went home)"
+   },
+   {
+    "filipino": "Manood",
+    "english": "to watch"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w127",
+  "filipino": "sumayaw",
+  "english": "to dance (danced)",
+  "definition": "To move the body to music.",
+  "exampleFilipino": "Sumayaw sila sa piyesta.",
+  "exampleEnglish": "They danced at the fiesta.",
+  "pronunciation": "soo-mah-YOW",
+  "syllables": [
+   "su",
+   "ma",
+   "yaw"
+  ],
+  "related": [
+   {
+    "filipino": "Umuwi",
+    "english": "to go home (went home)"
+   },
+   {
+    "filipino": "Manood",
+    "english": "to watch"
+   },
+   {
+    "filipino": "Kumain",
+    "english": "to eat (ate)"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w128",
+  "filipino": "umuwi",
+  "english": "to go home (went home)",
+  "definition": "To return to one's home.",
+  "exampleFilipino": "Umuwi kami nang maaga.",
+  "exampleEnglish": "We went home early.",
+  "pronunciation": "oo-moo-WEE",
+  "syllables": [
+   "u",
+   "mu",
+   "wi"
+  ],
+  "related": [
+   {
+    "filipino": "Manood",
+    "english": "to watch"
+   },
+   {
+    "filipino": "Kumain",
+    "english": "to eat (ate)"
+   },
+   {
+    "filipino": "Uminom",
+    "english": "to drink (drank)"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w129",
+  "filipino": "manood",
+  "english": "to watch",
+  "definition": "To look at a show or a movie.",
+  "exampleFilipino": "Manood tayo ng pelikula.",
+  "exampleEnglish": "Let's watch a movie.",
+  "pronunciation": "mah-NOH-ohd",
+  "syllables": [
+   "ma",
+   "no",
+   "od"
+  ],
+  "related": [
+   {
+    "filipino": "Kumain",
+    "english": "to eat (ate)"
+   },
+   {
+    "filipino": "Uminom",
+    "english": "to drink (drank)"
+   },
+   {
+    "filipino": "Matulog",
+    "english": "to sleep"
+   }
+  ],
+  "category": "Actions",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w130",
+  "filipino": "maganda",
+  "english": "beautiful / nice",
+  "definition": "Pleasing to see, hear, or experience.",
+  "exampleFilipino": "Maganda ang tanawin sa bundok.",
+  "exampleEnglish": "The view from the mountain is beautiful.",
+  "pronunciation": "mah-GAHN-dah",
+  "syllables": [
+   "ma",
+   "gan",
+   "da"
+  ],
+  "usage": "Use 'maganda' for people, places, things, and even weather. 'Gwapo' is used for a handsome man.",
+  "related": [
+   {
+    "filipino": "Pangit",
+    "english": "ugly"
+   },
+   {
+    "filipino": "Gwapo",
+    "english": "handsome"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w131",
+  "filipino": "pangit",
+  "english": "ugly",
+  "definition": "Not pleasing to look at.",
+  "exampleFilipino": "Pangit ang kulay ng damit na iyon.",
+  "exampleEnglish": "The color of that shirt is ugly.",
+  "pronunciation": "pah-NGEET",
+  "syllables": [
+   "pa",
+   "ngit"
+  ],
+  "usage": "Take care when using 'pangit' about a person, since it can hurt feelings.",
+  "related": [
+   {
+    "filipino": "Maganda",
+    "english": "beautiful / nice"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w132",
+  "filipino": "malaki",
+  "english": "big",
+  "definition": "Large in size.",
+  "exampleFilipino": "Malaki ang bahay nila.",
+  "exampleEnglish": "Their house is big.",
+  "pronunciation": "mah-LAH-kee",
+  "syllables": [
+   "ma",
+   "la",
+   "ki"
+  ],
+  "related": [
+   {
+    "filipino": "Maliit",
+    "english": "small"
+   },
+   {
+    "filipino": "Mataas",
+    "english": "tall / high"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w133",
+  "filipino": "maliit",
+  "english": "small",
+  "definition": "Little in size.",
+  "exampleFilipino": "Maliit ang pusa.",
+  "exampleEnglish": "The cat is small.",
+  "pronunciation": "mah-LEE-eet",
+  "syllables": [
+   "ma",
+   "li",
+   "it"
+  ],
+  "related": [
+   {
+    "filipino": "Malaki",
+    "english": "big"
+   },
+   {
+    "filipino": "Mababa",
+    "english": "low / short"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w134",
+  "filipino": "mataas",
+  "english": "tall / high",
+  "definition": "Reaching far above the ground.",
+  "exampleFilipino": "Mataas ang puno.",
+  "exampleEnglish": "The tree is tall.",
+  "pronunciation": "mah-TAH-ahs",
+  "syllables": [
+   "ma",
+   "ta",
+   "as"
+  ],
+  "related": [
+   {
+    "filipino": "Mababa",
+    "english": "low / short"
+   },
+   {
+    "filipino": "Malaki",
+    "english": "big"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w135",
+  "filipino": "mababa",
+  "english": "low / short",
+  "definition": "Not high.",
+  "exampleFilipino": "Mababa ang mesa.",
+  "exampleEnglish": "The table is low.",
+  "pronunciation": "mah-BAH-bah",
+  "syllables": [
+   "ma",
+   "ba",
+   "ba"
+  ],
+  "related": [
+   {
+    "filipino": "Mataas",
+    "english": "tall / high"
+   },
+   {
+    "filipino": "Maliit",
+    "english": "small"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w136",
+  "filipino": "mabilis",
+  "english": "fast",
+  "definition": "Moving or doing something quickly.",
+  "exampleFilipino": "Mabilis siyang magbasa.",
+  "exampleEnglish": "He or she reads fast.",
+  "pronunciation": "mah-bee-LEES",
+  "syllables": [
+   "ma",
+   "bi",
+   "lis"
+  ],
+  "related": [
+   {
+    "filipino": "Mabagal",
+    "english": "slow"
+   },
+   {
+    "filipino": "Tumakbo",
+    "english": "to run (ran)"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w137",
+  "filipino": "mabagal",
+  "english": "slow",
+  "definition": "Not fast.",
+  "exampleFilipino": "Mabagal ang pagong.",
+  "exampleEnglish": "The turtle is slow.",
+  "pronunciation": "mah-bah-GAHL",
+  "syllables": [
+   "ma",
+   "ba",
+   "gal"
+  ],
+  "related": [
+   {
+    "filipino": "Mabilis",
+    "english": "fast"
+   },
+   {
+    "filipino": "Maglakad",
+    "english": "to walk"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w138",
+  "filipino": "mainit",
+  "english": "hot / warm",
+  "definition": "Having a high temperature.",
+  "exampleFilipino": "Mainit ang kape.",
+  "exampleEnglish": "The coffee is hot.",
+  "pronunciation": "mah-EE-neet",
+  "syllables": [
+   "ma",
+   "i",
+   "nit"
+  ],
+  "related": [
+   {
+    "filipino": "Malamig",
+    "english": "cold"
+   },
+   {
+    "filipino": "Araw",
+    "english": "day / sun"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w139",
+  "filipino": "malamig",
+  "english": "cold",
+  "definition": "Having a low temperature.",
+  "exampleFilipino": "Malamig ang tubig.",
+  "exampleEnglish": "The water is cold.",
+  "pronunciation": "mah-LAH-meeg",
+  "syllables": [
+   "ma",
+   "la",
+   "mig"
+  ],
+  "related": [
+   {
+    "filipino": "Mainit",
+    "english": "hot / warm"
+   },
+   {
+    "filipino": "Ulan",
+    "english": "rain"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w140",
+  "filipino": "malinis",
+  "english": "clean",
+  "definition": "Free from dirt.",
+  "exampleFilipino": "Malinis ang aming bahay.",
+  "exampleEnglish": "Our house is clean.",
+  "pronunciation": "mah-lee-NEES",
+  "syllables": [
+   "ma",
+   "li",
+   "nis"
+  ],
+  "related": [
+   {
+    "filipino": "Marumi",
+    "english": "dirty"
+   },
+   {
+    "filipino": "Maligo",
+    "english": "to take a bath"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w141",
+  "filipino": "marumi",
+  "english": "dirty",
+  "definition": "Not clean.",
+  "exampleFilipino": "Marumi ang sapatos ko.",
+  "exampleEnglish": "My shoes are dirty.",
+  "pronunciation": "mah-ROO-mee",
+  "syllables": [
+   "ma",
+   "ru",
+   "mi"
+  ],
+  "related": [
+   {
+    "filipino": "Malinis",
+    "english": "clean"
+   },
+   {
+    "filipino": "Lupa",
+    "english": "soil / land"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w142",
+  "filipino": "bago",
+  "english": "new",
+  "definition": "Recently made or bought.",
+  "exampleFilipino": "Bago ang bag ko.",
+  "exampleEnglish": "My bag is new.",
+  "pronunciation": "BAH-goh",
+  "syllables": [
+   "ba",
+   "go"
+  ],
+  "usage": "'Bago' also means 'before', as in 'bago kumain' (before eating).",
+  "related": [
+   {
+    "filipino": "Luma",
+    "english": "old (for things)"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w143",
+  "filipino": "luma",
+  "english": "old (for things)",
+  "definition": "Not new.",
+  "exampleFilipino": "Luma ang aklat.",
+  "exampleEnglish": "The book is old.",
+  "pronunciation": "LOO-mah",
+  "syllables": [
+   "lu",
+   "ma"
+  ],
+  "usage": "Use 'luma' for things. For an old person, say 'matanda'.",
+  "related": [
+   {
+    "filipino": "Bago",
+    "english": "new"
+   },
+   {
+    "filipino": "Matanda",
+    "english": "old (for people)"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w144",
+  "filipino": "madali",
+  "english": "easy",
+  "definition": "Not hard to do.",
+  "exampleFilipino": "Madali ang aralin.",
+  "exampleEnglish": "The lesson is easy.",
+  "pronunciation": "mah-DAH-lee",
+  "syllables": [
+   "ma",
+   "da",
+   "li"
+  ],
+  "related": [
+   {
+    "filipino": "Mahirap",
+    "english": "difficult / poor"
+   },
+   {
+    "filipino": "Aralin",
+    "english": "lesson"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w145",
+  "filipino": "mahirap",
+  "english": "difficult / poor",
+  "definition": "Hard to do. It can also mean having little money.",
+  "exampleFilipino": "Mahirap ang pagsusulit.",
+  "exampleEnglish": "The test is difficult.",
+  "pronunciation": "mah-HEE-rahp",
+  "syllables": [
+   "ma",
+   "hi",
+   "rap"
+  ],
+  "usage": "'Mahirap' also means 'poor' (having little money). The sentence tells you which meaning is used.",
+  "related": [
+   {
+    "filipino": "Madali",
+    "english": "easy"
+   },
+   {
+    "filipino": "Pagsusulit",
+    "english": "test"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w146",
+  "filipino": "masarap",
+  "english": "delicious",
+  "definition": "Having a very good taste.",
+  "exampleFilipino": "Masarap ang adobo.",
+  "exampleEnglish": "The adobo is delicious.",
+  "pronunciation": "mah-SAH-rahp",
+  "syllables": [
+   "ma",
+   "sa",
+   "rap"
+  ],
+  "related": [
+   {
+    "filipino": "Matamis",
+    "english": "sweet"
+   },
+   {
+    "filipino": "Ulam",
+    "english": "dish eaten with rice"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w147",
+  "filipino": "mabait",
+  "english": "kind",
+  "definition": "Nice and caring toward others.",
+  "exampleFilipino": "Mabait ang batang iyon.",
+  "exampleEnglish": "That child is kind.",
+  "pronunciation": "mah-BAH-eet",
+  "syllables": [
+   "ma",
+   "ba",
+   "it"
+  ],
+  "related": [
+   {
+    "filipino": "Matalino",
+    "english": "smart"
+   },
+   {
+    "filipino": "Kaibigan",
+    "english": "friend"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w148",
+  "filipino": "matamis",
+  "english": "sweet",
+  "definition": "Having a taste like sugar.",
+  "exampleFilipino": "Matamis ang mangga.",
+  "exampleEnglish": "The mango is sweet.",
+  "pronunciation": "mah-TAH-mees",
+  "syllables": [
+   "ma",
+   "ta",
+   "mis"
+  ],
+  "related": [
+   {
+    "filipino": "Asukal",
+    "english": "sugar"
+   },
+   {
+    "filipino": "Masarap",
+    "english": "delicious"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w149",
+  "filipino": "matalino",
+  "english": "smart",
+  "definition": "Able to learn and think well.",
+  "exampleFilipino": "Matalino ang kapatid ko.",
+  "exampleEnglish": "My sibling is smart.",
+  "pronunciation": "mah-tah-LEE-noh",
+  "syllables": [
+   "ma",
+   "ta",
+   "li",
+   "no"
+  ],
+  "related": [
+   {
+    "filipino": "Mabait",
+    "english": "kind"
+   },
+   {
+    "filipino": "Mag-aaral",
+    "english": "student"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w150",
+  "filipino": "malakas",
+  "english": "strong / loud",
+  "definition": "Having a lot of strength or sound.",
+  "exampleFilipino": "Malakas ang kalabaw.",
+  "exampleEnglish": "The carabao is strong.",
+  "pronunciation": "mah-LAH-kahs",
+  "syllables": [
+   "ma",
+   "la",
+   "kas"
+  ],
+  "related": [
+   {
+    "filipino": "Mahina",
+    "english": "weak / soft"
+   },
+   {
+    "filipino": "Kalabaw",
+    "english": "carabao"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w151",
+  "filipino": "mahina",
+  "english": "weak / soft",
+  "definition": "Not strong. It can also mean low in sound.",
+  "exampleFilipino": "Mahina ang hangin ngayon.",
+  "exampleEnglish": "The wind is weak today.",
+  "pronunciation": "mah-HEE-nah",
+  "syllables": [
+   "ma",
+   "hi",
+   "na"
+  ],
+  "related": [
+   {
+    "filipino": "Malakas",
+    "english": "strong / loud"
+   },
+   {
+    "filipino": "Hangin",
+    "english": "wind"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w152",
+  "filipino": "mahal",
+  "english": "expensive / dear",
+  "definition": "Costing a lot of money. It also means loved or dear.",
+  "exampleFilipino": "Mahal ang bagong sapatos.",
+  "exampleEnglish": "The new shoes are expensive.",
+  "pronunciation": "mah-HAHL",
+  "syllables": [
+   "ma",
+   "hal"
+  ],
+  "usage": "'Mahal' means both 'expensive' and 'loved'. 'Mahal kita' means 'I love you'.",
+  "related": [
+   {
+    "filipino": "Mura",
+    "english": "cheap"
+   },
+   {
+    "filipino": "Pag-ibig",
+    "english": "love"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w153",
+  "filipino": "mura",
+  "english": "cheap",
+  "definition": "Costing little money.",
+  "exampleFilipino": "Mura ang gulay sa palengke.",
+  "exampleEnglish": "Vegetables are cheap at the market.",
+  "pronunciation": "MOO-rah",
+  "syllables": [
+   "mu",
+   "ra"
+  ],
+  "related": [
+   {
+    "filipino": "Mahal",
+    "english": "expensive / dear"
+   },
+   {
+    "filipino": "Palengke",
+    "english": "market"
+   }
+  ],
+  "category": "Describing Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w154",
+  "filipino": "ako",
+  "english": "I / me",
+  "definition": "The word you use to talk about yourself.",
+  "exampleFilipino": "Ako si Ana.",
+  "exampleEnglish": "I am Ana.",
+  "pronunciation": "ah-KOH",
+  "syllables": [
+   "a",
+   "ko"
+  ],
+  "related": [
+   {
+    "filipino": "Ikaw",
+    "english": "you (one person)"
+   },
+   {
+    "filipino": "Siya",
+    "english": "he / she"
+   },
+   {
+    "filipino": "Kami",
+    "english": "we / us (not including you)"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w155",
+  "filipino": "ikaw",
+  "english": "you (one person)",
+  "definition": "The word you use to talk to one person.",
+  "exampleFilipino": "Ikaw ba si Mark?",
+  "exampleEnglish": "Are you Mark?",
+  "pronunciation": "ee-KOW",
+  "syllables": [
+   "i",
+   "kaw"
+  ],
+  "usage": "'Ikaw' is used at the start of a sentence or for emphasis. After a verb, the short form 'ka' is used, as in 'Kumain ka na?'",
+  "related": [
+   {
+    "filipino": "Ako",
+    "english": "I / me"
+   },
+   {
+    "filipino": "Siya",
+    "english": "he / she"
+   },
+   {
+    "filipino": "Kayo",
+    "english": "you (many people)"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w156",
+  "filipino": "siya",
+  "english": "he / she",
+  "definition": "The word for another person, for any gender.",
+  "exampleFilipino": "Siya ang bago kong guro.",
+  "exampleEnglish": "He or she is my new teacher.",
+  "pronunciation": "see-YAH",
+  "syllables": [
+   "si",
+   "ya"
+  ],
+  "usage": "Filipino does not have separate words for 'he' and 'she'. 'Siya' is used for both.",
+  "related": [
+   {
+    "filipino": "Ikaw",
+    "english": "you (one person)"
+   },
+   {
+    "filipino": "Sila",
+    "english": "they / them"
+   },
+   {
+    "filipino": "Ako",
+    "english": "I / me"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w157",
+  "filipino": "kami",
+  "english": "we / us (not including you)",
+  "definition": "The word for the speaker and others, but not the person being spoken to.",
+  "exampleFilipino": "Kumain kami sa palengke.",
+  "exampleEnglish": "We ate at the market.",
+  "pronunciation": "kah-MEE",
+  "syllables": [
+   "ka",
+   "mi"
+  ],
+  "usage": "'Kami' leaves out the person you are speaking to. 'Tayo' includes that person.",
+  "related": [
+   {
+    "filipino": "Tayo",
+    "english": "we / us (including you)"
+   },
+   {
+    "filipino": "Sila",
+    "english": "they / them"
+   },
+   {
+    "filipino": "Ako",
+    "english": "I / me"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w158",
+  "filipino": "tayo",
+  "english": "we / us (including you)",
+  "definition": "The word for the speaker, the person spoken to, and others.",
+  "exampleFilipino": "Magkita tayo bukas.",
+  "exampleEnglish": "Let's meet tomorrow.",
+  "pronunciation": "TAH-yoh",
+  "syllables": [
+   "ta",
+   "yo"
+  ],
+  "usage": "'Tayo' includes the person you are speaking to. 'Kami' leaves that person out.",
+  "related": [
+   {
+    "filipino": "Kami",
+    "english": "we / us (not including you)"
+   },
+   {
+    "filipino": "Kayo",
+    "english": "you (many people)"
+   },
+   {
+    "filipino": "Sila",
+    "english": "they / them"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w159",
+  "filipino": "kayo",
+  "english": "you (many people)",
+  "definition": "The word for talking to many people. It is also used to show respect to one person.",
+  "exampleFilipino": "Saan kayo pupunta?",
+  "exampleEnglish": "Where are you going?",
+  "pronunciation": "kah-YOH",
+  "syllables": [
+   "ka",
+   "yo"
+  ],
+  "usage": "Use 'kayo' for a group, or for one person you want to show respect to, such as a teacher or an elder.",
+  "related": [
+   {
+    "filipino": "Ikaw",
+    "english": "you (one person)"
+   },
+   {
+    "filipino": "Tayo",
+    "english": "we / us (including you)"
+   },
+   {
+    "filipino": "Sila",
+    "english": "they / them"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w160",
+  "filipino": "sila",
+  "english": "they / them",
+  "definition": "The word for other people.",
+  "exampleFilipino": "Naglalaro sila sa parke.",
+  "exampleEnglish": "They are playing at the park.",
+  "pronunciation": "see-LAH",
+  "syllables": [
+   "si",
+   "la"
+  ],
+  "related": [
+   {
+    "filipino": "Siya",
+    "english": "he / she"
+   },
+   {
+    "filipino": "Kami",
+    "english": "we / us (not including you)"
+   },
+   {
+    "filipino": "Tayo",
+    "english": "we / us (including you)"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w161",
+  "filipino": "sino",
+  "english": "who",
+  "definition": "A question word used to ask about a person.",
+  "exampleFilipino": "Sino ang guro mo?",
+  "exampleEnglish": "Who is your teacher?",
+  "pronunciation": "SEE-noh",
+  "syllables": [
+   "si",
+   "no"
+  ],
+  "related": [
+   {
+    "filipino": "Ano",
+    "english": "what"
+   },
+   {
+    "filipino": "Bakit",
+    "english": "why"
+   },
+   {
+    "filipino": "Paano",
+    "english": "how"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w162",
+  "filipino": "bakit",
+  "english": "why",
+  "definition": "A question word used to ask for a reason.",
+  "exampleFilipino": "Bakit ka umiiyak?",
+  "exampleEnglish": "Why are you crying?",
+  "pronunciation": "BAH-keet",
+  "syllables": [
+   "ba",
+   "kit"
+  ],
+  "related": [
+   {
+    "filipino": "Sino",
+    "english": "who"
+   },
+   {
+    "filipino": "Paano",
+    "english": "how"
+   },
+   {
+    "filipino": "Saan",
+    "english": "where"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w163",
+  "filipino": "paano",
+  "english": "how",
+  "definition": "A question word used to ask about the way to do something.",
+  "exampleFilipino": "Paano ka pumunta sa paaralan?",
+  "exampleEnglish": "How do you get to school?",
+  "pronunciation": "pah-AH-noh",
+  "syllables": [
+   "pa",
+   "a",
+   "no"
+  ],
+  "related": [
+   {
+    "filipino": "Sino",
+    "english": "who"
+   },
+   {
+    "filipino": "Bakit",
+    "english": "why"
+   },
+   {
+    "filipino": "Kailan",
+    "english": "when"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w164",
+  "filipino": "dito",
+  "english": "here",
+  "definition": "In this place, near the speaker.",
+  "exampleFilipino": "Dito ako nakatira.",
+  "exampleEnglish": "I live here.",
+  "pronunciation": "DEE-toh",
+  "syllables": [
+   "di",
+   "to"
+  ],
+  "related": [
+   {
+    "filipino": "Doon",
+    "english": "there"
+   },
+   {
+    "filipino": "Saan",
+    "english": "where"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w165",
+  "filipino": "doon",
+  "english": "there",
+  "definition": "In that place, away from the speaker.",
+  "exampleFilipino": "Doon tayo kakain.",
+  "exampleEnglish": "We will eat over there.",
+  "pronunciation": "doh-OHN",
+  "syllables": [
+   "do",
+   "on"
+  ],
+  "related": [
+   {
+    "filipino": "Dito",
+    "english": "here"
+   },
+   {
+    "filipino": "Saan",
+    "english": "where"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w166",
+  "filipino": "wala",
+  "english": "none / there is not",
+  "definition": "A word that means there is nothing.",
+  "exampleFilipino": "Wala akong pera.",
+  "exampleEnglish": "I have no money.",
+  "pronunciation": "WAH-lah",
+  "syllables": [
+   "wa",
+   "la"
+  ],
+  "usage": "'Wala' means 'there is none' or 'without'. Its opposite is 'mayroon' or 'may', which mean 'there is' or 'to have'.",
+  "related": [
+   {
+    "filipino": "Mayroon",
+    "english": "there is, to have"
+   },
+   {
+    "filipino": "Hindi",
+    "english": "no or not"
+   }
+  ],
+  "category": "Everyday Words",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w167",
+  "filipino": "gulay",
+  "english": "vegetable",
+  "definition": "A plant food such as cabbage or squash.",
+  "exampleFilipino": "Kumakain ako ng gulay araw-araw.",
+  "exampleEnglish": "I eat vegetables every day.",
+  "pronunciation": "GOO-ligh",
+  "syllables": [
+   "gu",
+   "lay"
+  ],
+  "related": [
+   {
+    "filipino": "Karne",
+    "english": "meat"
+   },
+   {
+    "filipino": "Itlog",
+    "english": "egg"
+   },
+   {
+    "filipino": "Asin",
+    "english": "salt"
+   }
+  ],
+  "category": "Food and Drinks",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w168",
+  "filipino": "karne",
+  "english": "meat",
+  "definition": "The flesh of animals eaten as food.",
+  "exampleFilipino": "Mahilig siya sa karne.",
+  "exampleEnglish": "He or she likes meat.",
+  "pronunciation": "KAHR-neh",
+  "syllables": [
+   "kar",
+   "ne"
+  ],
+  "related": [
+   {
+    "filipino": "Itlog",
+    "english": "egg"
+   },
+   {
+    "filipino": "Asin",
+    "english": "salt"
+   },
+   {
+    "filipino": "Asukal",
+    "english": "sugar"
+   }
+  ],
+  "category": "Food and Drinks",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w169",
+  "filipino": "itlog",
+  "english": "egg",
+  "definition": "A food from a hen that can be fried or boiled.",
+  "exampleFilipino": "Nagprito si Tatay ng itlog.",
+  "exampleEnglish": "Father fried an egg.",
+  "pronunciation": "EET-lohg",
+  "syllables": [
+   "it",
+   "log"
+  ],
+  "related": [
+   {
+    "filipino": "Asin",
+    "english": "salt"
+   },
+   {
+    "filipino": "Asukal",
+    "english": "sugar"
+   },
+   {
+    "filipino": "Sabaw",
+    "english": "soup / broth"
+   }
+  ],
+  "category": "Food and Drinks",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w170",
+  "filipino": "asin",
+  "english": "salt",
+  "definition": "A white seasoning that makes food salty.",
+  "exampleFilipino": "Lagyan mo ng asin ang sabaw.",
+  "exampleEnglish": "Put some salt in the soup.",
+  "pronunciation": "ah-SEEN",
+  "syllables": [
+   "a",
+   "sin"
+  ],
+  "related": [
+   {
+    "filipino": "Asukal",
+    "english": "sugar"
+   },
+   {
+    "filipino": "Sabaw",
+    "english": "soup / broth"
+   },
+   {
+    "filipino": "Kape",
+    "english": "coffee"
+   }
+  ],
+  "category": "Food and Drinks",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w171",
+  "filipino": "asukal",
+  "english": "sugar",
+  "definition": "A sweet white seasoning.",
+  "exampleFilipino": "Matamis ang kape dahil sa asukal.",
+  "exampleEnglish": "The coffee is sweet because of the sugar.",
+  "pronunciation": "ah-SOO-kahl",
+  "syllables": [
+   "a",
+   "su",
+   "kal"
+  ],
+  "related": [
+   {
+    "filipino": "Sabaw",
+    "english": "soup / broth"
+   },
+   {
+    "filipino": "Kape",
+    "english": "coffee"
+   },
+   {
+    "filipino": "Saging",
+    "english": "banana"
+   }
+  ],
+  "category": "Food and Drinks",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w172",
+  "filipino": "sabaw",
+  "english": "soup / broth",
+  "definition": "The liquid part of a cooked dish.",
+  "exampleFilipino": "Mainit ang sabaw.",
+  "exampleEnglish": "The soup is hot.",
+  "pronunciation": "sah-BOW",
+  "syllables": [
+   "sa",
+   "baw"
+  ],
+  "related": [
+   {
+    "filipino": "Kape",
+    "english": "coffee"
+   },
+   {
+    "filipino": "Saging",
+    "english": "banana"
+   },
+   {
+    "filipino": "Mangga",
+    "english": "mango"
+   }
+  ],
+  "category": "Food and Drinks",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w173",
+  "filipino": "kape",
+  "english": "coffee",
+  "definition": "A hot drink made from roasted beans.",
+  "exampleFilipino": "Umiinom si Tatay ng kape tuwing umaga.",
+  "exampleEnglish": "Father drinks coffee every morning.",
+  "pronunciation": "kah-PEH",
+  "syllables": [
+   "ka",
+   "pe"
+  ],
+  "related": [
+   {
+    "filipino": "Saging",
+    "english": "banana"
+   },
+   {
+    "filipino": "Mangga",
+    "english": "mango"
+   },
+   {
+    "filipino": "Mansanas",
+    "english": "apple"
+   }
+  ],
+  "category": "Food and Drinks",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w174",
+  "filipino": "saging",
+  "english": "banana",
+  "definition": "A long yellow fruit.",
+  "exampleFilipino": "Matamis ang saging.",
+  "exampleEnglish": "The banana is sweet.",
+  "pronunciation": "SAH-geeng",
+  "syllables": [
+   "sa",
+   "ging"
+  ],
+  "related": [
+   {
+    "filipino": "Mangga",
+    "english": "mango"
+   },
+   {
+    "filipino": "Mansanas",
+    "english": "apple"
+   },
+   {
+    "filipino": "Gulay",
+    "english": "vegetable"
+   }
+  ],
+  "category": "Food and Drinks",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w175",
+  "filipino": "mangga",
+  "english": "mango",
+  "definition": "A sweet yellow tropical fruit.",
+  "exampleFilipino": "Paborito ko ang mangga.",
+  "exampleEnglish": "Mango is my favorite.",
+  "pronunciation": "MAHNG-gah",
+  "syllables": [
+   "mang",
+   "ga"
+  ],
+  "related": [
+   {
+    "filipino": "Mansanas",
+    "english": "apple"
+   },
+   {
+    "filipino": "Gulay",
+    "english": "vegetable"
+   },
+   {
+    "filipino": "Karne",
+    "english": "meat"
+   }
+  ],
+  "category": "Food and Drinks",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w176",
+  "filipino": "mansanas",
+  "english": "apple",
+  "definition": "A round fruit that is red or green.",
+  "exampleFilipino": "Kumain ako ng mansanas.",
+  "exampleEnglish": "I ate an apple.",
+  "pronunciation": "mahn-SAH-nahs",
+  "syllables": [
+   "man",
+   "sa",
+   "nas"
+  ],
+  "related": [
+   {
+    "filipino": "Gulay",
+    "english": "vegetable"
+   },
+   {
+    "filipino": "Karne",
+    "english": "meat"
+   },
+   {
+    "filipino": "Itlog",
+    "english": "egg"
+   }
+  ],
+  "category": "Food and Drinks",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w177",
+  "filipino": "kalye",
+  "english": "street",
+  "definition": "A road in a town or city.",
+  "exampleFilipino": "Malinis ang kalye sa amin.",
+  "exampleEnglish": "The street in our area is clean.",
+  "pronunciation": "KAHL-yeh",
+  "syllables": [
+   "kal",
+   "ye"
+  ],
+  "related": [
+   {
+    "filipino": "Kusina",
+    "english": "kitchen"
+   },
+   {
+    "filipino": "Banyo",
+    "english": "bathroom"
+   },
+   {
+    "filipino": "Aklatan",
+    "english": "library"
+   }
+  ],
+  "category": "Places",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w178",
+  "filipino": "kusina",
+  "english": "kitchen",
+  "definition": "The room where food is cooked.",
+  "exampleFilipino": "Nasa kusina si Nanay.",
+  "exampleEnglish": "Mother is in the kitchen.",
+  "pronunciation": "koo-SEE-nah",
+  "syllables": [
+   "ku",
+   "si",
+   "na"
+  ],
+  "related": [
+   {
+    "filipino": "Banyo",
+    "english": "bathroom"
+   },
+   {
+    "filipino": "Aklatan",
+    "english": "library"
+   },
+   {
+    "filipino": "Plaza",
+    "english": "plaza / town square"
+   }
+  ],
+  "category": "Places",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w179",
+  "filipino": "banyo",
+  "english": "bathroom",
+  "definition": "The room used for bathing or using the toilet.",
+  "exampleFilipino": "Nasaan ang banyo?",
+  "exampleEnglish": "Where is the bathroom?",
+  "pronunciation": "BAHN-yoh",
+  "syllables": [
+   "ban",
+   "yo"
+  ],
+  "usage": "Many Filipinos also say 'CR' (comfort room) for the bathroom.",
+  "related": [
+   {
+    "filipino": "Aklatan",
+    "english": "library"
+   },
+   {
+    "filipino": "Plaza",
+    "english": "plaza / town square"
+   },
+   {
+    "filipino": "Tulay",
+    "english": "bridge"
+   }
+  ],
+  "category": "Places",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w180",
+  "filipino": "aklatan",
+  "english": "library",
+  "definition": "A place with many books.",
+  "exampleFilipino": "Tahimik sa aklatan.",
+  "exampleEnglish": "It is quiet in the library.",
+  "pronunciation": "ahk-LAH-tahn",
+  "syllables": [
+   "ak",
+   "la",
+   "tan"
+  ],
+  "related": [
+   {
+    "filipino": "Plaza",
+    "english": "plaza / town square"
+   },
+   {
+    "filipino": "Tulay",
+    "english": "bridge"
+   },
+   {
+    "filipino": "Lungsod",
+    "english": "city"
+   }
+  ],
+  "category": "Places",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w181",
+  "filipino": "plaza",
+  "english": "plaza / town square",
+  "definition": "An open public space in the middle of a town.",
+  "exampleFilipino": "Maraming tao sa plaza tuwing piyesta.",
+  "exampleEnglish": "There are many people at the plaza during the fiesta.",
+  "pronunciation": "PLAH-zah",
+  "syllables": [
+   "pla",
+   "za"
+  ],
+  "related": [
+   {
+    "filipino": "Tulay",
+    "english": "bridge"
+   },
+   {
+    "filipino": "Lungsod",
+    "english": "city"
+   },
+   {
+    "filipino": "Probinsya",
+    "english": "province"
+   }
+  ],
+  "category": "Places",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w182",
+  "filipino": "tulay",
+  "english": "bridge",
+  "definition": "A structure that lets you cross a river or road.",
+  "exampleFilipino": "Tumawid kami sa tulay.",
+  "exampleEnglish": "We crossed the bridge.",
+  "pronunciation": "too-LIGH",
+  "syllables": [
+   "tu",
+   "lay"
+  ],
+  "related": [
+   {
+    "filipino": "Lungsod",
+    "english": "city"
+   },
+   {
+    "filipino": "Probinsya",
+    "english": "province"
+   },
+   {
+    "filipino": "Kalye",
+    "english": "street"
+   }
+  ],
+  "category": "Places",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w183",
+  "filipino": "lungsod",
+  "english": "city",
+  "definition": "A large and busy town.",
+  "exampleFilipino": "Maraming sasakyan sa lungsod.",
+  "exampleEnglish": "There are many vehicles in the city.",
+  "pronunciation": "loong-SOHD",
+  "syllables": [
+   "lung",
+   "sod"
+  ],
+  "related": [
+   {
+    "filipino": "Probinsya",
+    "english": "province"
+   },
+   {
+    "filipino": "Kalye",
+    "english": "street"
+   },
+   {
+    "filipino": "Kusina",
+    "english": "kitchen"
+   }
+  ],
+  "category": "Places",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w184",
+  "filipino": "probinsya",
+  "english": "province",
+  "definition": "A region outside the big cities.",
+  "exampleFilipino": "Nasa probinsya ang lolo at lola ko.",
+  "exampleEnglish": "My grandparents are in the province.",
+  "pronunciation": "proh-BEEN-syah",
+  "syllables": [
+   "pro",
+   "bin",
+   "sya"
+  ],
+  "related": [
+   {
+    "filipino": "Kalye",
+    "english": "street"
+   },
+   {
+    "filipino": "Kusina",
+    "english": "kitchen"
+   },
+   {
+    "filipino": "Banyo",
+    "english": "bathroom"
+   }
+  ],
+  "category": "Places",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w185",
+  "filipino": "papel",
+  "english": "paper",
+  "definition": "Thin sheets used for writing or drawing.",
+  "exampleFilipino": "Kumuha ako ng papel.",
+  "exampleEnglish": "I took some paper.",
+  "pronunciation": "pah-PEHL",
+  "syllables": [
+   "pa",
+   "pel"
+  ],
+  "related": [
+   {
+    "filipino": "Bolpen",
+    "english": "pen"
+   },
+   {
+    "filipino": "Kuwaderno",
+    "english": "notebook"
+   },
+   {
+    "filipino": "Upuan",
+    "english": "chair"
+   }
+  ],
+  "category": "School Vocabulary",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w186",
+  "filipino": "bolpen",
+  "english": "pen",
+  "definition": "A tool for writing with ink.",
+  "exampleFilipino": "Asul ang bolpen ko.",
+  "exampleEnglish": "My pen is blue.",
+  "pronunciation": "BOHL-pehn",
+  "syllables": [
+   "bol",
+   "pen"
+  ],
+  "related": [
+   {
+    "filipino": "Kuwaderno",
+    "english": "notebook"
+   },
+   {
+    "filipino": "Upuan",
+    "english": "chair"
+   },
+   {
+    "filipino": "Mesa",
+    "english": "table"
+   }
+  ],
+  "category": "School Vocabulary",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w187",
+  "filipino": "kuwaderno",
+  "english": "notebook",
+  "definition": "A book with blank pages for writing notes.",
+  "exampleFilipino": "Isinulat ko sa kuwaderno ang aralin.",
+  "exampleEnglish": "I wrote the lesson in my notebook.",
+  "pronunciation": "koo-wah-DEHR-noh",
+  "syllables": [
+   "ku",
+   "wa",
+   "der",
+   "no"
+  ],
+  "related": [
+   {
+    "filipino": "Upuan",
+    "english": "chair"
+   },
+   {
+    "filipino": "Mesa",
+    "english": "table"
+   },
+   {
+    "filipino": "Aralin",
+    "english": "lesson"
+   }
+  ],
+  "category": "School Vocabulary",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w188",
+  "filipino": "upuan",
+  "english": "chair",
+  "definition": "Something you sit on.",
+  "exampleFilipino": "Umupo ka sa upuan.",
+  "exampleEnglish": "Sit on the chair.",
+  "pronunciation": "oo-POO-ahn",
+  "syllables": [
+   "u",
+   "pu",
+   "an"
+  ],
+  "related": [
+   {
+    "filipino": "Mesa",
+    "english": "table"
+   },
+   {
+    "filipino": "Aralin",
+    "english": "lesson"
+   },
+   {
+    "filipino": "Papel",
+    "english": "paper"
+   }
+  ],
+  "category": "School Vocabulary",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w189",
+  "filipino": "mesa",
+  "english": "table",
+  "definition": "A flat surface for putting things on.",
+  "exampleFilipino": "Nasa mesa ang aklat.",
+  "exampleEnglish": "The book is on the table.",
+  "pronunciation": "MEH-sah",
+  "syllables": [
+   "me",
+   "sa"
+  ],
+  "related": [
+   {
+    "filipino": "Aralin",
+    "english": "lesson"
+   },
+   {
+    "filipino": "Papel",
+    "english": "paper"
+   },
+   {
+    "filipino": "Bolpen",
+    "english": "pen"
+   }
+  ],
+  "category": "School Vocabulary",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w190",
+  "filipino": "aralin",
+  "english": "lesson",
+  "definition": "A topic that students study.",
+  "exampleFilipino": "Basahin natin ang aralin.",
+  "exampleEnglish": "Let's read the lesson.",
+  "pronunciation": "ah-rah-LEEN",
+  "syllables": [
+   "a",
+   "ra",
+   "lin"
+  ],
+  "related": [
+   {
+    "filipino": "Papel",
+    "english": "paper"
+   },
+   {
+    "filipino": "Bolpen",
+    "english": "pen"
+   },
+   {
+    "filipino": "Kuwaderno",
+    "english": "notebook"
+   }
+  ],
+  "category": "School Vocabulary",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w191",
+  "filipino": "anak",
+  "english": "child (son or daughter)",
+  "definition": "A person's son or daughter.",
+  "exampleFilipino": "Si Nanay ay may tatlong anak.",
+  "exampleEnglish": "Mother has three children.",
+  "pronunciation": "ah-NAHK",
+  "syllables": [
+   "a",
+   "nak"
+  ],
+  "related": [
+   {
+    "filipino": "Apo",
+    "english": "grandchild"
+   },
+   {
+    "filipino": "Tito",
+    "english": "uncle"
+   },
+   {
+    "filipino": "Tita",
+    "english": "aunt"
+   }
+  ],
+  "category": "Family and Relationships",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w192",
+  "filipino": "apo",
+  "english": "grandchild",
+  "definition": "The child of a person's son or daughter.",
+  "exampleFilipino": "Mahal ng lola ang kanyang apo.",
+  "exampleEnglish": "The grandmother loves her grandchild.",
+  "pronunciation": "ah-POH",
+  "syllables": [
+   "a",
+   "po"
+  ],
+  "related": [
+   {
+    "filipino": "Lolo",
+    "english": "grandfather"
+   },
+   {
+    "filipino": "Lola",
+    "english": "grandmother"
+   },
+   {
+    "filipino": "Anak",
+    "english": "child (son or daughter)"
+   }
+  ],
+  "category": "Family and Relationships",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w193",
+  "filipino": "tito",
+  "english": "uncle",
+  "definition": "The brother of a parent.",
+  "exampleFilipino": "Dumalaw si Tito sa amin.",
+  "exampleEnglish": "Uncle visited us.",
+  "pronunciation": "TEE-toh",
+  "syllables": [
+   "ti",
+   "to"
+  ],
+  "usage": "'Tito' and 'tita' are also used for adult family friends, as in 'Tito Ben'.",
+  "related": [
+   {
+    "filipino": "Tita",
+    "english": "aunt"
+   },
+   {
+    "filipino": "Pinsan",
+    "english": "cousin"
+   },
+   {
+    "filipino": "Pamilya",
+    "english": "family"
+   }
+  ],
+  "category": "Family and Relationships",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w194",
+  "filipino": "tita",
+  "english": "aunt",
+  "definition": "The sister of a parent.",
+  "exampleFilipino": "Mabait si Tita Ana.",
+  "exampleEnglish": "Aunt Ana is kind.",
+  "pronunciation": "TEE-tah",
+  "syllables": [
+   "ti",
+   "ta"
+  ],
+  "related": [
+   {
+    "filipino": "Tito",
+    "english": "uncle"
+   },
+   {
+    "filipino": "Pinsan",
+    "english": "cousin"
+   },
+   {
+    "filipino": "Pamilya",
+    "english": "family"
+   }
+  ],
+  "category": "Family and Relationships",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w195",
+  "filipino": "pinsan",
+  "english": "cousin",
+  "definition": "The child of an aunt or uncle.",
+  "exampleFilipino": "Naglalaro kami ng pinsan ko.",
+  "exampleEnglish": "My cousin and I are playing.",
+  "pronunciation": "peen-SAHN",
+  "syllables": [
+   "pin",
+   "san"
+  ],
+  "related": [
+   {
+    "filipino": "Tito",
+    "english": "uncle"
+   },
+   {
+    "filipino": "Tita",
+    "english": "aunt"
+   },
+   {
+    "filipino": "Kapatid",
+    "english": "sibling"
+   }
+  ],
+  "category": "Family and Relationships",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w196",
+  "filipino": "magulang",
+  "english": "parents",
+  "definition": "A person's mother and father.",
+  "exampleFilipino": "Mahal ko ang aking mga magulang.",
+  "exampleEnglish": "I love my parents.",
+  "pronunciation": "mah-GOO-lahng",
+  "syllables": [
+   "ma",
+   "gu",
+   "lang"
+  ],
+  "related": [
+   {
+    "filipino": "Nanay",
+    "english": "mother"
+   },
+   {
+    "filipino": "Tatay",
+    "english": "father"
+   },
+   {
+    "filipino": "Anak",
+    "english": "child (son or daughter)"
+   }
+  ],
+  "category": "Family and Relationships",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w197",
+  "filipino": "tuwa",
+  "english": "joy",
+  "definition": "A feeling of great happiness.",
+  "exampleFilipino": "Puno ng tuwa ang puso ko.",
+  "exampleEnglish": "My heart is full of joy.",
+  "pronunciation": "TOO-wah",
+  "syllables": [
+   "tu",
+   "wa"
+  ],
+  "related": [
+   {
+    "filipino": "Masaya",
+    "english": "happy"
+   },
+   {
+    "filipino": "Ngiti",
+    "english": "smile"
+   }
+  ],
+  "category": "Emotions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w198",
+  "filipino": "pag-ibig",
+  "english": "love",
+  "definition": "A deep feeling of care for someone.",
+  "exampleFilipino": "Mahalaga ang pag-ibig sa pamilya.",
+  "exampleEnglish": "Love for family is important.",
+  "pronunciation": "pahg-ee-BEEG",
+  "syllables": [
+   "pag",
+   "i",
+   "big"
+  ],
+  "related": [
+   {
+    "filipino": "Mahal",
+    "english": "expensive / dear"
+   },
+   {
+    "filipino": "Puso",
+    "english": "heart"
+   },
+   {
+    "filipino": "Pamilya",
+    "english": "family"
+   }
+  ],
+  "category": "Emotions",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w199",
+  "filipino": "lungkot",
+  "english": "sadness",
+  "definition": "A feeling of being sad.",
+  "exampleFilipino": "Naramdaman ko ang lungkot.",
+  "exampleEnglish": "I felt sadness.",
+  "pronunciation": "LOONG-koht",
+  "syllables": [
+   "lung",
+   "kot"
+  ],
+  "related": [
+   {
+    "filipino": "Malungkot",
+    "english": "sad"
+   },
+   {
+    "filipino": "Luha",
+    "english": "tears"
+   }
+  ],
+  "category": "Emotions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w200",
+  "filipino": "kaba",
+  "english": "nervousness",
+  "definition": "A feeling of worry before something happens.",
+  "exampleFilipino": "May kaba ako bago ang pagsusulit.",
+  "exampleEnglish": "I feel nervous before the test.",
+  "pronunciation": "kah-BAH",
+  "syllables": [
+   "ka",
+   "ba"
+  ],
+  "related": [
+   {
+    "filipino": "Takot",
+    "english": "afraid"
+   },
+   {
+    "filipino": "Nahihiya",
+    "english": "shy"
+   }
+  ],
+  "category": "Emotions",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w201",
+  "filipino": "sabik",
+  "english": "eager",
+  "definition": "Looking forward to something very much.",
+  "exampleFilipino": "Sabik na akong makita ang lola ko.",
+  "exampleEnglish": "I am eager to see my grandmother.",
+  "pronunciation": "SAH-beek",
+  "syllables": [
+   "sa",
+   "bik"
+  ],
+  "related": [
+   {
+    "filipino": "Masaya",
+    "english": "happy"
+   },
+   {
+    "filipino": "Tuwa",
+    "english": "joy"
+   }
+  ],
+  "category": "Emotions",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w202",
+  "filipino": "sige",
+  "english": "okay / go ahead",
+  "definition": "A word used to agree, allow, or say a casual goodbye.",
+  "exampleFilipino": "Sige, pumunta na tayo.",
+  "exampleEnglish": "Okay, let's go now.",
+  "pronunciation": "SEE-geh",
+  "syllables": [
+   "si",
+   "ge"
+  ],
+  "usage": "'Sige' can mean 'okay', 'go ahead', or a casual 'bye' when ending a chat or call.",
+  "related": [
+   {
+    "filipino": "Oo",
+    "english": "yes"
+   },
+   {
+    "filipino": "Tara na",
+    "english": "let's go"
+   }
+  ],
+  "category": "Common Expressions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w203",
+  "filipino": "pakiusap",
+  "english": "request / please",
+  "definition": "A polite request for help or a favor.",
+  "exampleFilipino": "Pakiusap, tulungan mo ako.",
+  "exampleEnglish": "Please, help me.",
+  "pronunciation": "pah-kee-OO-sahp",
+  "syllables": [
+   "pa",
+   "ki",
+   "u",
+   "sap"
+  ],
+  "related": [
+   {
+    "filipino": "Salamat",
+    "english": "thank you"
+   },
+   {
+    "filipino": "Tulong",
+    "english": "help"
+   }
+  ],
+  "category": "Common Expressions",
+  "difficulty": "intermediate"
+ },
+ {
+  "id": "w204",
+  "filipino": "tulong",
+  "english": "help",
+  "definition": "Something done to assist someone.",
+  "exampleFilipino": "Kailangan ko ng tulong.",
+  "exampleEnglish": "I need help.",
+  "pronunciation": "too-LOHNG",
+  "syllables": [
+   "tu",
+   "long"
+  ],
+  "usage": "Shout 'Tulong!' to ask for help in an emergency.",
+  "related": [
+   {
+    "filipino": "Tumulong",
+    "english": "to help (helped)"
+   },
+   {
+    "filipino": "Pakiusap",
+    "english": "request / please"
+   }
+  ],
+  "category": "Common Expressions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w205",
+  "filipino": "tara na",
+  "english": "let's go",
+  "definition": "A casual way to invite someone to go with you.",
+  "exampleFilipino": "Tara na, kumain na tayo.",
+  "exampleEnglish": "Let's go, let's eat.",
+  "pronunciation": "TAH-rah nah",
+  "syllables": [
+   "ta",
+   "ra",
+   "na"
+  ],
+  "usage": "'Tara na' is casual, so it is best with friends and classmates.",
+  "related": [
+   {
+    "filipino": "Sige",
+    "english": "okay / go ahead"
+   },
+   {
+    "filipino": "Sandali lang",
+    "english": "just a moment"
+   }
+  ],
+  "category": "Common Expressions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w206",
+  "filipino": "pasensya na",
+  "english": "sorry / please be patient",
+  "definition": "A casual way to say sorry or to ask for patience.",
+  "exampleFilipino": "Pasensya na, hindi ko alam.",
+  "exampleEnglish": "Sorry, I do not know.",
+  "pronunciation": "pah-SEHN-syah nah",
+  "syllables": [
+   "pa",
+   "sen",
+   "sya",
+   "na"
+  ],
+  "related": [
+   {
+    "filipino": "Paumanhin",
+    "english": "excuse me / my apologies"
+   },
+   {
+    "filipino": "Patawad",
+    "english": "forgive me"
+   }
+  ],
+  "category": "Common Expressions",
+  "difficulty": "beginner"
+ },
+ {
+  "id": "w207",
+  "filipino": "sandali lang",
+  "english": "just a moment",
+  "definition": "A phrase used to ask someone to wait for a short time.",
+  "exampleFilipino": "Sandali lang, darating na ako.",
+  "exampleEnglish": "Just a moment, I am coming.",
+  "pronunciation": "sahn-DAH-lee lahng",
+  "syllables": [
+   "san",
+   "da",
+   "li",
+   "lang"
+  ],
+  "related": [
+   {
+    "filipino": "Sige",
+    "english": "okay / go ahead"
+   },
+   {
+    "filipino": "Tara na",
+    "english": "let's go"
+   }
+  ],
+  "category": "Common Expressions",
+  "difficulty": "beginner"
+ }
+]

@@ -1,0 +1,460 @@
+[
+  {
+    "id": "w020", "filipino": "ngayon", "english": "now / today",
+    "definition": "The present time, or this day.",
+    "exampleFilipino": "Maaga akong gumising ngayon.", "exampleEnglish": "I woke up early today.",
+    "pronunciation": "ngah-YOHN", "syllables": ["nga", "yon"],
+    "usage": "Use 'ngayon' for the present moment or today. It joins with other time words: 'ngayong umaga' (this morning) and 'ngayong gabi' (tonight).",
+    "related": [
+      {"filipino": "Ngayong araw", "english": "today, this day"},
+      {"filipino": "Ngayon din", "english": "right now"},
+      {"filipino": "Mamaya", "english": "later"},
+      {"filipino": "Kanina", "english": "a while ago"}
+    ],
+    "category": "Everyday Words", "difficulty": "beginner"
+  },
+  {
+    "id": "w021", "filipino": "bukas", "english": "tomorrow",
+    "definition": "The day after today.",
+    "exampleFilipino": "Magkikita tayo bukas.", "exampleEnglish": "We will meet tomorrow.",
+    "pronunciation": "BOO-kahs", "syllables": ["bu", "kas"],
+    "usage": "Use 'bukas' for tomorrow. The same spelling also means 'open' when said with a different stress, so the sentence tells you which meaning is used.",
+    "related": [
+      {"filipino": "Kahapon", "english": "yesterday"},
+      {"filipino": "Ngayon", "english": "now or today"},
+      {"filipino": "Sa makalawa", "english": "the day after tomorrow"}
+    ],
+    "category": "Everyday Words", "difficulty": "beginner"
+  },
+  {
+    "id": "w022", "filipino": "kahapon", "english": "yesterday",
+    "definition": "The day before today.",
+    "exampleFilipino": "Nag-aral kami kahapon.", "exampleEnglish": "We studied yesterday.",
+    "pronunciation": "kah-hah-POHN", "syllables": ["ka", "ha", "pon"],
+    "usage": "Use 'kahapon' for yesterday. Add a time of day to be exact, as in 'kahapon ng hapon' (yesterday afternoon).",
+    "related": [
+      {"filipino": "Ngayon", "english": "now or today"},
+      {"filipino": "Bukas", "english": "tomorrow"},
+      {"filipino": "Kanina", "english": "a while ago"}
+    ],
+    "category": "Everyday Words", "difficulty": "beginner"
+  },
+  {
+    "id": "w023", "filipino": "saan", "english": "where",
+    "definition": "A question word used to ask about a place.",
+    "exampleFilipino": "Saan ka pupunta?", "exampleEnglish": "Where are you going?",
+    "pronunciation": "sah-AHN", "syllables": ["sa", "an"],
+    "usage": "Use 'saan' to ask about a place, as in 'Saan ka nakatira?' (Where do you live?). The answer often starts with 'sa', as in 'Sa bahay' (at home).",
+    "related": [
+      {"filipino": "Nasaan", "english": "where is, used to ask the location of someone or something"},
+      {"filipino": "Dito", "english": "here"},
+      {"filipino": "Doon", "english": "there"}
+    ],
+    "category": "Everyday Words", "difficulty": "beginner"
+  },
+  {
+    "id": "w024", "filipino": "ano", "english": "what",
+    "definition": "A question word used to ask about a thing or an idea.",
+    "exampleFilipino": "Ano ang pangalan mo?", "exampleEnglish": "What is your name?",
+    "pronunciation": "AH-noh", "syllables": ["a", "no"],
+    "usage": "Use 'ano' to ask what something is, as in 'Ano ito?' (What is this?). It often pairs with 'ang', as in 'Ano ang...?'",
+    "related": [
+      {"filipino": "Sino", "english": "who"},
+      {"filipino": "Bakit", "english": "why"},
+      {"filipino": "Paano", "english": "how"},
+      {"filipino": "Kailan", "english": "when"}
+    ],
+    "category": "Everyday Words", "difficulty": "beginner"
+  },
+  {
+    "id": "w025", "filipino": "walang anuman", "english": "you're welcome",
+    "definition": "A polite reply to someone who says thank you.",
+    "exampleFilipino": "Walang anuman, masaya akong makatulong.", "exampleEnglish": "You're welcome, I am happy to help.",
+    "pronunciation": "WAH-lahng ah-noo-MAHN", "syllables": ["wa", "lang", "a", "nu", "man"],
+    "usage": "Say 'walang anuman' after someone thanks you. Add 'po' when speaking to elders or teachers: 'Walang anuman po.'",
+    "related": [
+      {"filipino": "Salamat", "english": "thank you"},
+      {"filipino": "Maraming salamat", "english": "thank you very much"}
+    ],
+    "category": "Common Expressions", "difficulty": "beginner"
+  },
+  {
+    "id": "w026", "filipino": "paalam", "english": "goodbye",
+    "definition": "A word used to say goodbye.",
+    "exampleFilipino": "Paalam na, kaibigan.", "exampleEnglish": "Goodbye, friend.",
+    "pronunciation": "pah-ah-LAHM", "syllables": ["pa", "a", "lam"],
+    "usage": "Use 'paalam' when saying goodbye, especially when you will not see someone for a while. 'Magpaalam' means to say goodbye or to ask permission to leave.",
+    "related": [
+      {"filipino": "Hanggang sa muli", "english": "until we meet again"},
+      {"filipino": "Mag-ingat ka", "english": "take care"},
+      {"filipino": "Magpaalam", "english": "to say goodbye or ask permission"}
+    ],
+    "category": "Common Expressions", "difficulty": "intermediate"
+  },
+  {
+    "id": "w027", "filipino": "mag-ingat", "english": "be careful / take care",
+    "definition": "To be careful, or a way of wishing someone to stay safe.",
+    "exampleFilipino": "Mag-ingat ka sa daan.", "exampleEnglish": "Be careful on the road.",
+    "pronunciation": "mahg-ee-NGAHT", "syllables": ["mag", "i", "ngat"],
+    "usage": "Say 'mag-ingat ka' to wish someone safety when they leave. Add 'po' for elders: 'Mag-ingat po kayo.' The word 'ingat' alone means care or caution.",
+    "related": [
+      {"filipino": "Ingat", "english": "care or caution"},
+      {"filipino": "Ingat ka", "english": "take care, a short and casual form"},
+      {"filipino": "Paalam", "english": "goodbye"}
+    ],
+    "category": "Common Expressions", "difficulty": "intermediate"
+  },
+  {
+    "id": "w028", "filipino": "magandang hapon", "english": "good afternoon",
+    "definition": "A greeting used in the afternoon.",
+    "exampleFilipino": "Magandang hapon po, Sir.", "exampleEnglish": "Good afternoon, sir.",
+    "pronunciation": "mah-gahn-DAHNG HAH-pon", "syllables": ["ma", "gan", "dang", "ha", "pon"],
+    "usage": "Use this greeting after midday until the evening. Add 'po' to be respectful: 'Magandang hapon po.'",
+    "related": [
+      {"filipino": "Magandang umaga", "english": "good morning"},
+      {"filipino": "Magandang tanghali", "english": "good noon"},
+      {"filipino": "Magandang gabi", "english": "good evening"}
+    ],
+    "category": "Common Expressions", "difficulty": "beginner"
+  },
+  {
+    "id": "w029", "filipino": "magandang gabi", "english": "good evening",
+    "definition": "A greeting used in the evening.",
+    "exampleFilipino": "Magandang gabi po sa inyong lahat.", "exampleEnglish": "Good evening to all of you.",
+    "pronunciation": "mah-gahn-DAHNG gah-BEE", "syllables": ["ma", "gan", "dang", "ga", "bi"],
+    "usage": "Use this greeting in the evening, after the sun sets. Add 'po' to be respectful. The word 'gabi' alone means night or evening.",
+    "related": [
+      {"filipino": "Magandang hapon", "english": "good afternoon"},
+      {"filipino": "Magandang umaga", "english": "good morning"},
+      {"filipino": "Gabi", "english": "night or evening"}
+    ],
+    "category": "Common Expressions", "difficulty": "beginner"
+  },
+  {
+    "id": "w030", "filipino": "aklat", "english": "book",
+    "definition": "A set of printed pages bound together for reading or study.",
+    "exampleFilipino": "Nagbabasa ako ng aklat.", "exampleEnglish": "I am reading a book.",
+    "pronunciation": "ahk-LAHT", "syllables": ["ak", "lat"],
+    "usage": "Use 'aklat' for a book, especially one for reading or study. The word 'libro' is also very common in everyday speech.",
+    "related": [
+      {"filipino": "Libro", "english": "book, common in everyday speech"},
+      {"filipino": "Magbasa", "english": "to read"},
+      {"filipino": "Pahina", "english": "page"}
+    ],
+    "category": "School Vocabulary", "difficulty": "beginner"
+  },
+  {
+    "id": "w031", "filipino": "lapis", "english": "pencil",
+    "definition": "A tool for writing or drawing, made of graphite in a wooden case.",
+    "exampleFilipino": "Kailangan ko ng lapis at papel.", "exampleEnglish": "I need a pencil and paper.",
+    "pronunciation": "LAH-pees", "syllables": ["la", "pis"],
+    "usage": "'Lapis' is a pencil. A pen is called 'bolpen', and an eraser is 'pambura'.",
+    "related": [
+      {"filipino": "Bolpen", "english": "pen"},
+      {"filipino": "Papel", "english": "paper"},
+      {"filipino": "Pambura", "english": "eraser"},
+      {"filipino": "Kuwaderno", "english": "notebook"}
+    ],
+    "category": "School Vocabulary", "difficulty": "beginner"
+  },
+  {
+    "id": "w032", "filipino": "mag-aaral", "english": "student",
+    "definition": "A person who studies in a school.",
+    "exampleFilipino": "Masipag ang mag-aaral na iyon.", "exampleEnglish": "That student is hardworking.",
+    "pronunciation": "mahg-ah-AH-rahl", "syllables": ["mag", "a", "a", "ral"],
+    "usage": "Use 'mag-aaral' for a student. The same word also means 'will study' as a verb, as in 'Mag-aaral ako' (I will study). 'Estudyante' is also common in everyday speech.",
+    "related": [
+      {"filipino": "Estudyante", "english": "student, common in everyday speech"},
+      {"filipino": "Kaklase", "english": "classmate"},
+      {"filipino": "Guro", "english": "teacher"}
+    ],
+    "category": "School Vocabulary", "difficulty": "beginner"
+  },
+  {
+    "id": "w033", "filipino": "silid-aralan", "english": "classroom",
+    "definition": "A room where students are taught.",
+    "exampleFilipino": "Malinis ang aming silid-aralan.", "exampleEnglish": "Our classroom is clean.",
+    "pronunciation": "SEE-leed ah-RAH-lahn", "syllables": ["si", "lid", "a", "ra", "lan"],
+    "usage": "'Silid-aralan' literally means a room for learning. In everyday speech, many students simply say 'klasrum'.",
+    "related": [
+      {"filipino": "Klase", "english": "class"},
+      {"filipino": "Upuan", "english": "chair or seat"},
+      {"filipino": "Pisara", "english": "blackboard"}
+    ],
+    "category": "School Vocabulary", "difficulty": "intermediate"
+  },
+  {
+    "id": "w034", "filipino": "takdang-aralin", "english": "homework",
+    "definition": "School work that a teacher asks students to finish at home.",
+    "exampleFilipino": "Tapos ko na ang takdang-aralin ko.", "exampleEnglish": "I have finished my homework.",
+    "pronunciation": "TAHK-dahng ah-rah-LEEN", "syllables": ["tak", "dang", "a", "ra", "lin"],
+    "usage": "'Takdang-aralin' is homework or an assignment. A teacher might ask, 'Nagawa mo na ba ang takdang-aralin?' (Have you done the homework?).",
+    "related": [
+      {"filipino": "Aralin", "english": "lesson"},
+      {"filipino": "Gawain", "english": "task or activity"},
+      {"filipino": "Pagsusulit", "english": "test"}
+    ],
+    "category": "School Vocabulary", "difficulty": "advanced"
+  },
+  {
+    "id": "w035", "filipino": "pisara", "english": "blackboard",
+    "definition": "A board at the front of a classroom where the teacher writes.",
+    "exampleFilipino": "Sumulat ang guro sa pisara.", "exampleEnglish": "The teacher wrote on the board.",
+    "pronunciation": "pee-SAH-rah", "syllables": ["pi", "sa", "ra"],
+    "usage": "'Pisara' is the board at the front of a classroom, whether it is a blackboard or a whiteboard. Chalk is called 'tisa'.",
+    "related": [
+      {"filipino": "Tisa", "english": "chalk"},
+      {"filipino": "Guro", "english": "teacher"},
+      {"filipino": "Silid-aralan", "english": "classroom"}
+    ],
+    "category": "School Vocabulary", "difficulty": "beginner"
+  },
+  {
+    "id": "w036", "filipino": "lolo", "english": "grandfather",
+    "definition": "The father of a person's mother or father.",
+    "exampleFilipino": "Mahilig magkuwento si Lolo.", "exampleEnglish": "Grandfather loves to tell stories.",
+    "pronunciation": "LOH-loh", "syllables": ["lo", "lo"],
+    "usage": "Use 'lolo' for grandfather. Like 'nanay' and 'tatay', it starts with a capital letter when used like a name, as in 'si Lolo'.",
+    "related": [
+      {"filipino": "Lola", "english": "grandmother"},
+      {"filipino": "Apo", "english": "grandchild"},
+      {"filipino": "Pamilya", "english": "family"}
+    ],
+    "category": "Family and Relationships", "difficulty": "beginner"
+  },
+  {
+    "id": "w037", "filipino": "lola", "english": "grandmother",
+    "definition": "The mother of a person's mother or father.",
+    "exampleFilipino": "Mabait ang aking lola.", "exampleEnglish": "My grandmother is kind.",
+    "pronunciation": "LOH-lah", "syllables": ["lo", "la"],
+    "usage": "Use 'lola' for grandmother. Like 'nanay' and 'tatay', it starts with a capital letter when used like a name, as in 'si Lola'.",
+    "related": [
+      {"filipino": "Lolo", "english": "grandfather"},
+      {"filipino": "Apo", "english": "grandchild"},
+      {"filipino": "Pamilya", "english": "family"}
+    ],
+    "category": "Family and Relationships", "difficulty": "beginner"
+  },
+  {
+    "id": "w038", "filipino": "kuya", "english": "older brother",
+    "definition": "A word for a person's older brother.",
+    "exampleFilipino": "Tinutulungan ako ni Kuya sa aralin.", "exampleEnglish": "Older brother helps me with my lesson.",
+    "pronunciation": "KOO-yah", "syllables": ["ku", "ya"],
+    "usage": "Use 'kuya' for an older brother. Filipinos also call an older boy or man they respect 'kuya', even if he is not a relative, and add the name: 'Kuya Mark'.",
+    "related": [
+      {"filipino": "Ate", "english": "older sister"},
+      {"filipino": "Kapatid", "english": "sibling"},
+      {"filipino": "Bunso", "english": "youngest child"}
+    ],
+    "category": "Family and Relationships", "difficulty": "beginner"
+  },
+  {
+    "id": "w039", "filipino": "ate", "english": "older sister",
+    "definition": "A word for a person's older sister.",
+    "exampleFilipino": "Magaling kumanta ang ate ko.", "exampleEnglish": "My older sister sings well.",
+    "pronunciation": "AH-teh", "syllables": ["a", "te"],
+    "usage": "Use 'ate' for an older sister. Filipinos also call an older girl or woman they respect 'ate', even if she is not a relative, and add the name: 'Ate Ana'.",
+    "related": [
+      {"filipino": "Kuya", "english": "older brother"},
+      {"filipino": "Kapatid", "english": "sibling"},
+      {"filipino": "Panganay", "english": "eldest child"}
+    ],
+    "category": "Family and Relationships", "difficulty": "beginner"
+  },
+  {
+    "id": "w040", "filipino": "kaibigan", "english": "friend",
+    "definition": "A person you like and trust, and enjoy spending time with.",
+    "exampleFilipino": "Si Ana ay matalik kong kaibigan.", "exampleEnglish": "Ana is my close friend.",
+    "pronunciation": "kah-ee-BEE-gahn", "syllables": ["ka", "i", "bi", "gan"],
+    "usage": "Use 'kaibigan' for a friend. A close friend is 'matalik na kaibigan', and a group of friends is called a 'barkada'.",
+    "related": [
+      {"filipino": "Barkada", "english": "group of friends"},
+      {"filipino": "Magkaibigan", "english": "friends with each other"},
+      {"filipino": "Kaklase", "english": "classmate"}
+    ],
+    "category": "Family and Relationships", "difficulty": "beginner"
+  },
+  {
+    "id": "w041", "filipino": "ulam", "english": "dish eaten with rice",
+    "definition": "The main dish of a meal, such as meat, fish, or vegetables, eaten with rice.",
+    "exampleFilipino": "Ano ang ulam natin ngayon?", "exampleEnglish": "What is our dish today?",
+    "pronunciation": "OO-lahm", "syllables": ["u", "lam"],
+    "usage": "'Ulam' is the dish eaten with rice. A common question at home is 'Ano ang ulam?' (What is the dish?).",
+    "related": [
+      {"filipino": "Kanin", "english": "cooked rice"},
+      {"filipino": "Pagkain", "english": "food"},
+      {"filipino": "Hapunan", "english": "dinner"}
+    ],
+    "category": "Food and Drinks", "difficulty": "beginner"
+  },
+  {
+    "id": "w042", "filipino": "tinapay", "english": "bread",
+    "definition": "A baked food made from flour.",
+    "exampleFilipino": "Bumili si Tatay ng tinapay.", "exampleEnglish": "Father bought bread.",
+    "pronunciation": "tee-NAH-pigh", "syllables": ["ti", "na", "pay"],
+    "usage": "'Tinapay' means bread. 'Pandesal' is the soft bread roll that many Filipinos eat for breakfast.",
+    "related": [
+      {"filipino": "Pandesal", "english": "soft bread roll"},
+      {"filipino": "Almusal", "english": "breakfast"},
+      {"filipino": "Gatas", "english": "milk"}
+    ],
+    "category": "Food and Drinks", "difficulty": "beginner"
+  },
+  {
+    "id": "w043", "filipino": "gatas", "english": "milk",
+    "definition": "A white drink that comes from animals such as cows.",
+    "exampleFilipino": "Umiinom ako ng gatas tuwing umaga.", "exampleEnglish": "I drink milk every morning.",
+    "pronunciation": "GAH-tahs", "syllables": ["ga", "tas"],
+    "usage": "'Gatas' is milk. Coconut milk is called 'gata', so take care not to mix the two words up.",
+    "related": [
+      {"filipino": "Tubig", "english": "water"},
+      {"filipino": "Inumin", "english": "a drink or beverage"},
+      {"filipino": "Gata", "english": "coconut milk"}
+    ],
+    "category": "Food and Drinks", "difficulty": "beginner"
+  },
+  {
+    "id": "w044", "filipino": "prutas", "english": "fruit",
+    "definition": "A sweet or juicy food that grows on plants and trees.",
+    "exampleFilipino": "Masustansya ang prutas.", "exampleEnglish": "Fruit is nutritious.",
+    "pronunciation": "PROO-tahs", "syllables": ["pru", "tas"],
+    "usage": "'Prutas' means fruit. Some common fruits are 'saging' (banana), 'mangga' (mango), and 'mansanas' (apple).",
+    "related": [
+      {"filipino": "Saging", "english": "banana"},
+      {"filipino": "Mangga", "english": "mango"},
+      {"filipino": "Mansanas", "english": "apple"}
+    ],
+    "category": "Food and Drinks", "difficulty": "beginner"
+  },
+  {
+    "id": "w045", "filipino": "isda", "english": "fish",
+    "definition": "An animal that lives in water, also eaten as food.",
+    "exampleFilipino": "Gusto ng pamilya ko ang pritong isda.", "exampleEnglish": "My family likes fried fish.",
+    "pronunciation": "ees-DAH", "syllables": ["is", "da"],
+    "usage": "'Isda' is fish, both the animal and the food. Fish is a very common 'ulam' in Filipino meals.",
+    "related": [
+      {"filipino": "Pritong isda", "english": "fried fish"},
+      {"filipino": "Ulam", "english": "dish eaten with rice"},
+      {"filipino": "Sabaw", "english": "soup or broth"}
+    ],
+    "category": "Food and Drinks", "difficulty": "beginner"
+  },
+  {
+    "id": "w046", "filipino": "bahay", "english": "house / home",
+    "definition": "A building where people live.",
+    "exampleFilipino": "Nasa bahay si Nanay.", "exampleEnglish": "Mother is at home.",
+    "pronunciation": "BAH-high", "syllables": ["ba", "hay"],
+    "usage": "'Bahay' means house or home. 'Sa bahay' means at home, and 'umuwi' means to go home.",
+    "related": [
+      {"filipino": "Tahanan", "english": "home"},
+      {"filipino": "Silid", "english": "room"},
+      {"filipino": "Umuwi", "english": "to go home"},
+      {"filipino": "Pamilya", "english": "family"}
+    ],
+    "category": "Places", "difficulty": "beginner"
+  },
+  {
+    "id": "w047", "filipino": "tindahan", "english": "store",
+    "definition": "A place where goods are sold.",
+    "exampleFilipino": "Bumibili kami ng pagkain sa tindahan.", "exampleEnglish": "We buy food at the store.",
+    "pronunciation": "teen-DAH-hahn", "syllables": ["tin", "da", "han"],
+    "usage": "'Tindahan' is a store. A small neighborhood store is called a 'sari-sari store'.",
+    "related": [
+      {"filipino": "Sari-sari store", "english": "small neighborhood store"},
+      {"filipino": "Tindero / Tindera", "english": "male seller / female seller"},
+      {"filipino": "Pamilihan", "english": "marketplace"}
+    ],
+    "category": "Places", "difficulty": "beginner"
+  },
+  {
+    "id": "w048", "filipino": "ospital", "english": "hospital",
+    "definition": "A place where sick or hurt people are treated.",
+    "exampleFilipino": "Nasa ospital ang doktor.", "exampleEnglish": "The doctor is at the hospital.",
+    "pronunciation": "os-pee-TAHL", "syllables": ["os", "pi", "tal"],
+    "usage": "'Ospital' is a hospital. Many Filipino words for places and people come from Spanish, like 'ospital' and 'klinika' (clinic).",
+    "related": [
+      {"filipino": "Doktor", "english": "doctor"},
+      {"filipino": "Nars", "english": "nurse"},
+      {"filipino": "Klinika", "english": "clinic"}
+    ],
+    "category": "Places", "difficulty": "beginner"
+  },
+  {
+    "id": "w049", "filipino": "parke", "english": "park",
+    "definition": "A public place with grass and trees where people play or relax.",
+    "exampleFilipino": "Naglalaro ang mga bata sa parke.", "exampleEnglish": "The children are playing at the park.",
+    "pronunciation": "PAHR-keh", "syllables": ["par", "ke"],
+    "usage": "'Parke' is a park. Add 'sa' to say 'at the park': 'sa parke'.",
+    "related": [
+      {"filipino": "Palaruan", "english": "playground"},
+      {"filipino": "Bata", "english": "child"},
+      {"filipino": "Laro", "english": "game or play"}
+    ],
+    "category": "Places", "difficulty": "beginner"
+  },
+  {
+    "id": "w050", "filipino": "bayan", "english": "town",
+    "definition": "A community that is larger than a village and smaller than a city.",
+    "exampleFilipino": "Maraming tindahan sa bayan.", "exampleEnglish": "There are many stores in the town.",
+    "pronunciation": "BAH-yahn", "syllables": ["ba", "yan"],
+    "usage": "'Bayan' means town. It can also mean nation or country, as in 'Mahal ko ang aking bayan' (I love my country), so the sentence tells you which meaning is used.",
+    "related": [
+      {"filipino": "Lungsod", "english": "city"},
+      {"filipino": "Barangay", "english": "the smallest local community"},
+      {"filipino": "Probinsya", "english": "province"}
+    ],
+    "category": "Places", "difficulty": "advanced"
+  },
+  {
+    "id": "w051", "filipino": "galit", "english": "angry",
+    "definition": "Feeling strong displeasure toward someone or something.",
+    "exampleFilipino": "Hindi ako galit sa iyo.", "exampleEnglish": "I am not angry with you.",
+    "pronunciation": "GAH-leet", "syllables": ["ga", "lit"],
+    "usage": "Use 'galit' to say someone is angry, as in 'Galit siya.' Use 'galit sa' for the person or thing you are angry at.",
+    "related": [
+      {"filipino": "Inis", "english": "annoyed"},
+      {"filipino": "Poot", "english": "deep anger or resentment"},
+      {"filipino": "Magalit", "english": "to become angry"}
+    ],
+    "category": "Emotions", "difficulty": "intermediate"
+  },
+  {
+    "id": "w052", "filipino": "takot", "english": "afraid / fear",
+    "definition": "Feeling worried or scared because of something dangerous or unknown.",
+    "exampleFilipino": "Takot ako sa dilim.", "exampleEnglish": "I am afraid of the dark.",
+    "pronunciation": "TAH-kot", "syllables": ["ta", "kot"],
+    "usage": "Use 'takot' to say you are afraid, as in 'Takot ako.' Use 'takot sa' for the thing you fear. It also works as a noun meaning fear.",
+    "related": [
+      {"filipino": "Matakot", "english": "to be afraid"},
+      {"filipino": "Kaba", "english": "nervousness"},
+      {"filipino": "Tapang", "english": "courage"}
+    ],
+    "category": "Emotions", "difficulty": "intermediate"
+  },
+  {
+    "id": "w053", "filipino": "pagod", "english": "tired",
+    "definition": "Feeling without energy after work or activity.",
+    "exampleFilipino": "Pagod ako pagkatapos ng klase.", "exampleEnglish": "I am tired after class.",
+    "pronunciation": "pah-GOHD", "syllables": ["pa", "god"],
+    "usage": "Use 'pagod' for being tired after work or activity. For feeling sleepy, say 'antok' instead.",
+    "related": [
+      {"filipino": "Antok", "english": "sleepy"},
+      {"filipino": "Pahinga", "english": "rest"},
+      {"filipino": "Lakas", "english": "strength"}
+    ],
+    "category": "Emotions", "difficulty": "beginner"
+  },
+  {
+    "id": "w054", "filipino": "nahihiya", "english": "shy / embarrassed",
+    "definition": "Feeling shy or embarrassed.",
+    "exampleFilipino": "Nahihiya ako kapag nagsasalita sa harap ng klase.", "exampleEnglish": "I feel shy when speaking in front of the class.",
+    "pronunciation": "nah-hee-HEE-yah", "syllables": ["na", "hi", "hi", "ya"],
+    "usage": "Use 'nahihiya' to say you feel shy or embarrassed right now, as in 'Nahihiya ako.' The root word is 'hiya', which means shyness or shame.",
+    "related": [
+      {"filipino": "Hiya", "english": "shyness or shame"},
+      {"filipino": "Mahiyain", "english": "a shy person"},
+      {"filipino": "Kinakabahan", "english": "feeling nervous"}
+    ],
+    "category": "Emotions", "difficulty": "advanced"
+  }
+]

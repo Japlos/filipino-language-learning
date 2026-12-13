@@ -1,0 +1,710 @@
+[
+ {
+  "id": "g001",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word is a pangngalan (noun)?",
+  "answer": "aklat",
+  "wrong": [
+   "masaya",
+   "tumakbo",
+   "mabilis"
+  ],
+  "explanation": "A pangngalan names a person, place, thing, or idea. 'Aklat' means book."
+ },
+ {
+  "id": "g002",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word is a pandiwa (verb)?",
+  "answer": "kumain",
+  "wrong": [
+   "mesa",
+   "masarap",
+   "bahay"
+  ],
+  "explanation": "A pandiwa shows an action. 'Kumain' means to eat or ate."
+ },
+ {
+  "id": "g003",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word is a pang-uri (adjective)?",
+  "answer": "maganda",
+  "wrong": [
+   "paaralan",
+   "sumulat",
+   "kahapon"
+  ],
+  "explanation": "A pang-uri describes a noun. 'Maganda' means beautiful."
+ },
+ {
+  "id": "g004",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word is a panghalip (pronoun)?",
+  "answer": "ako",
+  "wrong": [
+   "tubig",
+   "masaya",
+   "bukas"
+  ],
+  "explanation": "A panghalip takes the place of a noun. 'Ako' means I or me."
+ },
+ {
+  "id": "g005",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word is a pang-abay (adverb) that tells when?",
+  "answer": "kahapon",
+  "wrong": [
+   "guro",
+   "matalino",
+   "nagluto"
+  ],
+  "explanation": "A pang-abay tells more about an action. 'Kahapon' means yesterday, so it tells when."
+ },
+ {
+  "id": "g006",
+  "instruction": "Choose the best answer.",
+  "prompt": "In 'Nagluto si Nanay ng adobo', which word is the pandiwa (verb)?",
+  "answer": "Nagluto",
+  "wrong": [
+   "Nanay",
+   "adobo",
+   "si"
+  ],
+  "explanation": "'Nagluto' shows the action, which is cooking."
+ },
+ {
+  "id": "g007",
+  "instruction": "Choose the best answer.",
+  "prompt": "In 'Masarap ang pagkain sa palengke', which word is the pang-uri (adjective)?",
+  "answer": "Masarap",
+  "wrong": [
+   "pagkain",
+   "palengke",
+   "ang"
+  ],
+  "explanation": "'Masarap' describes the food. It means delicious."
+ },
+ {
+  "id": "g008",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which is a pangngalang pantangi (proper noun)?",
+  "answer": "Maynila",
+  "wrong": [
+   "lungsod",
+   "bayan",
+   "paaralan"
+  ],
+  "explanation": "A pangngalang pantangi names one specific person or place, and starts with a capital letter. 'Maynila' is Manila."
+ },
+ {
+  "id": "g009",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which is a pangngalang pambalana (common noun)?",
+  "answer": "aso",
+  "wrong": [
+   "Pedro",
+   "Pilipinas",
+   "Maynila"
+  ],
+  "explanation": "A pangngalang pambalana names things in general. 'Aso' means dog. The other words name specific people or places."
+ },
+ {
+  "id": "g010",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word means 'he or she'?",
+  "answer": "siya",
+  "wrong": [
+   "kami",
+   "sila",
+   "ikaw"
+  ],
+  "explanation": "Filipino has one word for both 'he' and 'she': siya."
+ },
+ {
+  "id": "g011",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word means 'we', including the person you are talking to?",
+  "answer": "tayo",
+  "wrong": [
+   "kami",
+   "sila",
+   "kayo"
+  ],
+  "explanation": "'Tayo' includes the listener. 'Kami' leaves the listener out."
+ },
+ {
+  "id": "g012",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word means 'we', NOT including the person you are talking to?",
+  "answer": "kami",
+  "wrong": [
+   "tayo",
+   "sila",
+   "kayo"
+  ],
+  "explanation": "'Kami' leaves the listener out. 'Tayo' includes the listener."
+ },
+ {
+  "id": "g013",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word means 'you' when talking to many people, or to one person respectfully?",
+  "answer": "kayo",
+  "wrong": [
+   "ikaw",
+   "sila",
+   "siya"
+  ],
+  "explanation": "'Kayo' is the plural 'you'. It is also used to show respect to one person."
+ },
+ {
+  "id": "g014",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word means 'they'?",
+  "answer": "sila",
+  "wrong": [
+   "siya",
+   "kami",
+   "ikaw"
+  ],
+  "explanation": "'Sila' means they or them."
+ },
+ {
+  "id": "g015",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which one means 'my book'?",
+  "answer": "aklat ko",
+  "wrong": [
+   "aklat mo",
+   "aklat niya",
+   "aklat nila"
+  ],
+  "explanation": "'Ko' means my. 'Mo' is your, 'niya' is his or her, and 'nila' is their."
+ },
+ {
+  "id": "g016",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which one means 'your book' (one person)?",
+  "answer": "aklat mo",
+  "wrong": [
+   "aklat ko",
+   "aklat niya",
+   "aklat namin"
+  ],
+  "explanation": "'Mo' means your, when you talk to one person."
+ },
+ {
+  "id": "g017",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which one means 'their house'?",
+  "answer": "bahay nila",
+  "wrong": [
+   "bahay niya",
+   "bahay ko",
+   "bahay mo"
+  ],
+  "explanation": "'Nila' means their."
+ },
+ {
+  "id": "g018",
+  "instruction": "Choose the best answer.",
+  "prompt": "Fill in the blank: Pumunta ako ___ palengke. (I went to the market.)",
+  "answer": "sa",
+  "wrong": [
+   "ang",
+   "ng",
+   "si"
+  ],
+  "explanation": "'Sa' marks a place or direction."
+ },
+ {
+  "id": "g019",
+  "instruction": "Choose the best answer.",
+  "prompt": "Fill in the blank: Bumili si Nanay ___ tinapay. (Mother bought bread.)",
+  "answer": "ng",
+  "wrong": [
+   "sa",
+   "si",
+   "ay"
+  ],
+  "explanation": "'Ng' marks the thing that the action is done to."
+ },
+ {
+  "id": "g020",
+  "instruction": "Choose the best answer.",
+  "prompt": "Fill in the blank: ___ Ana ay masipag. (Ana is hardworking.)",
+  "answer": "Si",
+  "wrong": [
+   "Ang",
+   "Ng",
+   "Sa"
+  ],
+  "explanation": "'Si' marks a person's name when it is the one the sentence is about."
+ },
+ {
+  "id": "g021",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word shows that a noun is plural, as in '___ aklat' (books)?",
+  "answer": "mga",
+  "wrong": [
+   "ang",
+   "sa",
+   "si"
+  ],
+  "explanation": "'Mga' placed before a noun means many."
+ },
+ {
+  "id": "g022",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which sentence uses 'ay', with the subject first?",
+  "answer": "Si Ana ay kumain ng mangga.",
+  "wrong": [
+   "Kumain si Ana ng mangga.",
+   "Kumain ng mangga si Ana.",
+   "Kumain na si Ana."
+  ],
+  "explanation": "Filipino sentences usually start with the verb. 'Ay' is used when the subject comes first."
+ },
+ {
+  "id": "g023",
+  "instruction": "Choose the best answer.",
+  "prompt": "How do you say 'yes' respectfully to your teacher?",
+  "answer": "Opo",
+  "wrong": [
+   "Oo",
+   "Hindi",
+   "Sige"
+  ],
+  "explanation": "'Opo' is the respectful form of 'oo'."
+ },
+ {
+  "id": "g024",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which sentence is respectful?",
+  "answer": "Kumusta po kayo?",
+  "wrong": [
+   "Kumusta ka?",
+   "Kumusta ka na?",
+   "Uy, kumusta?"
+  ],
+  "explanation": "'Po' and 'kayo' show respect to elders and teachers."
+ },
+ {
+  "id": "g025",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word do you add to a sentence to show respect to an elder?",
+  "answer": "po",
+  "wrong": [
+   "na",
+   "pa",
+   "ba"
+  ],
+  "explanation": "'Po' shows respect. 'Na', 'pa', and 'ba' are other small words with different jobs."
+ },
+ {
+  "id": "g026",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word turns a statement into a yes-or-no question, as in 'Kumain ka na ___?'",
+  "answer": "ba",
+  "wrong": [
+   "po",
+   "ay",
+   "ng"
+  ],
+  "explanation": "'Ba' makes a sentence a question."
+ },
+ {
+  "id": "g027",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word means 'don't' when you give a command?",
+  "answer": "huwag",
+  "wrong": [
+   "hindi",
+   "wala",
+   "ayaw"
+  ],
+  "explanation": "'Huwag' is used for commands, like 'Huwag kang tumakbo.'"
+ },
+ {
+  "id": "g028",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word means 'there is none'?",
+  "answer": "wala",
+  "wrong": [
+   "hindi",
+   "huwag",
+   "ayaw"
+  ],
+  "explanation": "'Wala' means none or not having something."
+ },
+ {
+  "id": "g029",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word means 'do not want'?",
+  "answer": "ayaw",
+  "wrong": [
+   "gusto",
+   "wala",
+   "huwag"
+  ],
+  "explanation": "'Ayaw' means do not want. Its opposite is 'gusto' (want)."
+ },
+ {
+  "id": "g030",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which word makes a verb or an adjective negative, as in 'Hindi ako gutom'?",
+  "answer": "hindi",
+  "wrong": [
+   "wala",
+   "huwag",
+   "mayroon"
+  ],
+  "explanation": "'Hindi' means no or not, and it goes before the word it makes negative."
+ },
+ {
+  "id": "g031",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which question word asks about a person?",
+  "answer": "sino",
+  "wrong": [
+   "ano",
+   "saan",
+   "kailan"
+  ],
+  "explanation": "'Sino' means who."
+ },
+ {
+  "id": "g032",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which question word asks about a place?",
+  "answer": "saan",
+  "wrong": [
+   "sino",
+   "ano",
+   "bakit"
+  ],
+  "explanation": "'Saan' means where."
+ },
+ {
+  "id": "g033",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which question word asks for a reason?",
+  "answer": "bakit",
+  "wrong": [
+   "paano",
+   "kailan",
+   "sino"
+  ],
+  "explanation": "'Bakit' means why."
+ },
+ {
+  "id": "g034",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which question word asks about the way to do something?",
+  "answer": "paano",
+  "wrong": [
+   "bakit",
+   "saan",
+   "ano"
+  ],
+  "explanation": "'Paano' means how."
+ },
+ {
+  "id": "g035",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which question word asks about time?",
+  "answer": "kailan",
+  "wrong": [
+   "saan",
+   "sino",
+   "paano"
+  ],
+  "explanation": "'Kailan' means when."
+ },
+ {
+  "id": "g036",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which question word asks about a thing or an idea?",
+  "answer": "ano",
+  "wrong": [
+   "sino",
+   "kailan",
+   "saan"
+  ],
+  "explanation": "'Ano' means what."
+ },
+ {
+  "id": "g037",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which form means 'ate' (the action is finished)?",
+  "answer": "kumain",
+  "wrong": [
+   "kumakain",
+   "kakain",
+   "kain"
+  ],
+  "explanation": "A finished action uses forms like 'kumain'. 'Kumakain' is happening now, and 'kakain' is still to come."
+ },
+ {
+  "id": "g038",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which form means 'is eating' (the action is happening now)?",
+  "answer": "kumakain",
+  "wrong": [
+   "kumain",
+   "kakain",
+   "kain"
+  ],
+  "explanation": "'Kumakain' shows an action that is happening now."
+ },
+ {
+  "id": "g039",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which form means 'will eat' (the action has not started)?",
+  "answer": "kakain",
+  "wrong": [
+   "kumain",
+   "kumakain",
+   "kain"
+  ],
+  "explanation": "'Kakain' shows an action that has not started yet."
+ },
+ {
+  "id": "g040",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which form means 'cooked' (finished)?",
+  "answer": "nagluto",
+  "wrong": [
+   "nagluluto",
+   "magluluto",
+   "magluto"
+  ],
+  "explanation": "'Nagluto' is finished, 'nagluluto' is happening now, and 'magluluto' is still to come."
+ },
+ {
+  "id": "g041",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which form means 'will cook'?",
+  "answer": "magluluto",
+  "wrong": [
+   "nagluto",
+   "nagluluto",
+   "magluto"
+  ],
+  "explanation": "'Magluluto' shows an action that has not started yet."
+ },
+ {
+  "id": "g042",
+  "instruction": "Choose the best answer.",
+  "prompt": "Which form means 'is cooking'?",
+  "answer": "nagluluto",
+  "wrong": [
+   "nagluto",
+   "magluluto",
+   "magluto"
+  ],
+  "explanation": "'Nagluluto' shows an action that is happening now."
+ },
+ {
+  "id": "g043",
+  "instruction": "Choose the best answer.",
+  "prompt": "How do you say 'beautiful child'?",
+  "answer": "magandang bata",
+  "wrong": [
+   "maganda bata",
+   "magandang ng bata",
+   "bata magandang"
+  ],
+  "explanation": "'Maganda' becomes 'magandang' when it connects to the noun after it."
+ },
+ {
+  "id": "g044",
+  "instruction": "Choose the best answer.",
+  "prompt": "What does the prefix 'ma-' often do, as in 'ganda' becoming 'maganda'?",
+  "answer": "It makes a describing word (an adjective)",
+  "wrong": [
+   "It makes a word plural",
+   "It makes a word mean 'not'",
+   "It turns a word into a question"
+  ],
+  "explanation": "'Ma-' plus a root word often makes an adjective: ganda becomes maganda, and tamis becomes matamis."
+ },
+ {
+  "id": "g045",
+  "instruction": "Choose the best answer.",
+  "prompt": "How do you say 'for you'?",
+  "answer": "para sa iyo",
+  "wrong": [
+   "mula sa iyo",
+   "tungkol sa iyo",
+   "kasama mo"
+  ],
+  "explanation": "'Para sa' means for. 'Mula sa' is from, 'tungkol sa' is about, and 'kasama' is with."
+ },
+ {
+  "id": "g046",
+  "instruction": "Choose the best answer.",
+  "prompt": "What is the opposite (kasalungat) of 'maganda'?",
+  "answer": "pangit",
+  "wrong": [
+   "matalino",
+   "mataas",
+   "malinis"
+  ],
+  "explanation": "'Pangit' means ugly, the opposite of 'maganda' (beautiful)."
+ },
+ {
+  "id": "g047",
+  "instruction": "Choose the best answer.",
+  "prompt": "What is the opposite of 'mataas' (tall)?",
+  "answer": "mababa",
+  "wrong": [
+   "malaki",
+   "mabilis",
+   "mainit"
+  ],
+  "explanation": "'Mababa' means low or short."
+ },
+ {
+  "id": "g048",
+  "instruction": "Choose the best answer.",
+  "prompt": "What is the opposite of 'malaki' (big)?",
+  "answer": "maliit",
+  "wrong": [
+   "mababa",
+   "mahina",
+   "mabagal"
+  ],
+  "explanation": "'Maliit' means small."
+ },
+ {
+  "id": "g049",
+  "instruction": "Choose the best answer.",
+  "prompt": "What is the opposite of 'mabilis' (fast)?",
+  "answer": "mabagal",
+  "wrong": [
+   "mahina",
+   "maliit",
+   "mura"
+  ],
+  "explanation": "'Mabagal' means slow."
+ },
+ {
+  "id": "g050",
+  "instruction": "Choose the best answer.",
+  "prompt": "What is the opposite of 'mainit' (hot)?",
+  "answer": "malamig",
+  "wrong": [
+   "marumi",
+   "luma",
+   "mahirap"
+  ],
+  "explanation": "'Malamig' means cold."
+ },
+ {
+  "id": "g051",
+  "instruction": "Choose the best answer.",
+  "prompt": "What is the opposite of 'masaya' (happy)?",
+  "answer": "malungkot",
+  "wrong": [
+   "galit",
+   "pagod",
+   "takot"
+  ],
+  "explanation": "'Malungkot' means sad."
+ },
+ {
+  "id": "g052",
+  "instruction": "Choose the best answer.",
+  "prompt": "What is the opposite of 'malinis' (clean)?",
+  "answer": "marumi",
+  "wrong": [
+   "mabango",
+   "malaki",
+   "mabilis"
+  ],
+  "explanation": "'Marumi' means dirty."
+ },
+ {
+  "id": "g053",
+  "instruction": "Choose the best answer.",
+  "prompt": "What is the opposite of 'bago' (new)?",
+  "answer": "luma",
+  "wrong": [
+   "mura",
+   "madali",
+   "mababa"
+  ],
+  "explanation": "'Luma' means old, for things."
+ },
+ {
+  "id": "g054",
+  "instruction": "Choose the best answer.",
+  "prompt": "What is the opposite of 'madali' (easy)?",
+  "answer": "mahirap",
+  "wrong": [
+   "malamig",
+   "mababa",
+   "maliit"
+  ],
+  "explanation": "'Mahirap' means difficult."
+ },
+ {
+  "id": "g055",
+  "instruction": "Choose the best answer.",
+  "prompt": "How many letters are in the modern Filipino alphabet?",
+  "answer": "28",
+  "wrong": [
+   "20",
+   "26",
+   "31"
+  ],
+  "explanation": "The modern Filipino alphabet has 28 letters: the 26 letters of the English alphabet plus ñ and ng."
+ },
+ {
+  "id": "g056",
+  "instruction": "Choose the best answer.",
+  "prompt": "How many letters are in the old Filipino alphabet, the Abakada?",
+  "answer": "20",
+  "wrong": [
+   "26",
+   "28",
+   "31"
+  ],
+  "explanation": "The Abakada has 20 letters: 15 consonants (including ng) and 5 vowels."
+ },
+ {
+  "id": "g057",
+  "instruction": "Choose the best answer.",
+  "prompt": "What does 'patinig' mean in Filipino grammar?",
+  "answer": "Vowels",
+  "wrong": [
+   "Consonants",
+   "Syllables",
+   "Words"
+  ],
+  "explanation": "'Patinig' are the vowels: a, e, i, o, u. The consonants are called 'katinig'."
+ },
+ {
+  "id": "g058",
+  "instruction": "Choose the best answer.",
+  "prompt": "What is a 'pantig' in Filipino?",
+  "answer": "A syllable",
+  "wrong": [
+   "A sentence",
+   "A letter",
+   "A paragraph"
+  ],
+  "explanation": "A pantig is a syllable. The word 'bahay' has two pantig: ba and hay."
+ },
+ {
+  "id": "g059",
+  "instruction": "Choose the best answer.",
+  "prompt": "How many vowels (patinig) are in the Filipino alphabet?",
+  "answer": "5",
+  "wrong": [
+   "3",
+   "7",
+   "10"
+  ],
+  "explanation": "The five vowels are a, e, i, o, and u."
+ }
+]

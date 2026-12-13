@@ -1,0 +1,255 @@
+[
+  {
+    "id": "w001", "filipino": "kumusta", "english": "hello / how are you",
+    "definition": "A greeting used to ask how someone is doing.",
+    "exampleFilipino": "Kumusta ka na?", "exampleEnglish": "How have you been?",
+    "pronunciation": "koo-MOOS-tah", "syllables": ["ku", "mus", "ta"],
+    "usage": "Use 'kumusta' to greet someone and ask how they are. Add 'ka' when talking to one person ('Kumusta ka?'), and 'po' when talking to an elder or teacher ('Kumusta po kayo?').",
+    "related": [
+      {"filipino": "Kamusta", "english": "another common spelling of kumusta"},
+      {"filipino": "Mabuti", "english": "good or fine, a common reply"},
+      {"filipino": "Magandang araw", "english": "good day"}
+    ],
+    "category": "Everyday Words", "difficulty": "beginner"
+  },
+  {
+    "id": "w002", "filipino": "salamat", "english": "thank you",
+    "definition": "A word used to show thanks.",
+    "exampleFilipino": "Salamat sa tulong mo.", "exampleEnglish": "Thank you for your help.",
+    "pronunciation": "sah-LAH-maht", "syllables": ["sa", "la", "mat"],
+    "usage": "Say 'salamat' to thank someone. Add 'po' to be respectful ('Salamat po'), or say 'maraming salamat' for 'thank you very much'.",
+    "related": [
+      {"filipino": "Maraming salamat", "english": "thank you very much"},
+      {"filipino": "Walang anuman", "english": "you're welcome"},
+      {"filipino": "Pasasalamat", "english": "gratitude"}
+    ],
+    "category": "Everyday Words", "difficulty": "beginner"
+  },
+  {
+    "id": "w003", "filipino": "oo", "english": "yes",
+    "definition": "A word used to agree or answer positively.",
+    "exampleFilipino": "Oo, handa na ako.", "exampleEnglish": "Yes, I am ready.",
+    "pronunciation": "OH-oh", "syllables": ["o", "o"],
+    "usage": "Use 'oo' to say yes in everyday conversation. With elders, teachers, or people you do not know well, say 'opo' to show respect.",
+    "related": [
+      {"filipino": "Opo", "english": "yes, said respectfully"},
+      {"filipino": "Sige", "english": "okay, go ahead"},
+      {"filipino": "Tama", "english": "correct or right"}
+    ],
+    "category": "Everyday Words", "difficulty": "beginner"
+  },
+  {
+    "id": "w004", "filipino": "hindi", "english": "no / not",
+    "definition": "A word used to say no or to make a sentence negative.",
+    "exampleFilipino": "Hindi ako gutom.", "exampleEnglish": "I am not hungry.",
+    "pronunciation": "hin-DEE", "syllables": ["hin", "di"],
+    "usage": "Use 'hindi' to say no or to make a sentence negative. It usually comes right before the word it negates, as in 'Hindi ako gutom.' With elders, say 'Hindi po.'",
+    "related": [
+      {"filipino": "Wala", "english": "none, or there is not"},
+      {"filipino": "Ayaw", "english": "do not want"},
+      {"filipino": "Huwag", "english": "don't, used for commands"}
+    ],
+    "category": "Everyday Words", "difficulty": "beginner"
+  },
+  {
+    "id": "w005", "filipino": "magandang umaga", "english": "good morning",
+    "definition": "A greeting used in the morning.",
+    "exampleFilipino": "Magandang umaga po, Ma'am.", "exampleEnglish": "Good morning, ma'am.",
+    "pronunciation": "mah-gahn-DAHNG oo-MAH-gah", "syllables": ["ma", "gan", "dang", "u", "ma", "ga"],
+    "usage": "Use this greeting in the morning, until around noon. Add 'po' to be respectful: 'Magandang umaga po.' Other times of day follow the same pattern, such as 'Magandang hapon' (good afternoon) and 'Magandang gabi' (good evening).",
+    "related": [
+      {"filipino": "Magandang tanghali", "english": "good noon"},
+      {"filipino": "Magandang hapon", "english": "good afternoon"},
+      {"filipino": "Magandang gabi", "english": "good evening"}
+    ],
+    "category": "Common Expressions", "difficulty": "beginner"
+  },
+  {
+    "id": "w006", "filipino": "po", "english": "(word showing respect)",
+    "definition": "A small word added to a sentence to show respect, especially to elders and teachers.",
+    "exampleFilipino": "Salamat po.", "exampleEnglish": "Thank you (respectfully).",
+    "pronunciation": "poh", "syllables": ["po"],
+    "usage": "Add 'po' to a sentence when speaking to elders, teachers, or people you do not know well. It does not change the meaning. It only shows respect. It is usually not used with close friends or younger children.",
+    "related": [
+      {"filipino": "Opo", "english": "yes, said respectfully"},
+      {"filipino": "Paki", "english": "please, used before a request"},
+      {"filipino": "Mano po", "english": "a respectful greeting to elders"}
+    ],
+    "category": "Common Expressions", "difficulty": "intermediate"
+  },
+  {
+    "id": "w007", "filipino": "paumanhin", "english": "excuse me / my apologies",
+    "definition": "A polite word used to say sorry or to ask for pardon.",
+    "exampleFilipino": "Paumanhin po sa abala.", "exampleEnglish": "My apologies for the trouble.",
+    "pronunciation": "pah-oo-mahn-HEEN", "syllables": ["pa", "u", "man", "hin"],
+    "usage": "Use 'paumanhin' to apologize or excuse yourself politely, especially in respectful or formal situations. Adding 'po' makes it even more respectful. In casual talk, 'pasensya na' is also common.",
+    "related": [
+      {"filipino": "Pasensya na", "english": "sorry, please be patient with me"},
+      {"filipino": "Patawad", "english": "forgive me"},
+      {"filipino": "Pasintabi", "english": "excuse me, with your permission"}
+    ],
+    "category": "Common Expressions", "difficulty": "intermediate"
+  },
+  {
+    "id": "w008", "filipino": "paaralan", "english": "school",
+    "definition": "A place where students learn.",
+    "exampleFilipino": "Pumapasok ako sa paaralan tuwing umaga.", "exampleEnglish": "I go to school every morning.",
+    "pronunciation": "pah-ah-RAH-lahn", "syllables": ["pa", "a", "ra", "lan"],
+    "usage": "Use 'paaralan' for a school as a place or institution. In everyday speech, many people also say 'eskwelahan'.",
+    "related": [
+      {"filipino": "Eskwelahan", "english": "school, used in everyday speech"},
+      {"filipino": "Silid-aralan", "english": "classroom"},
+      {"filipino": "Mag-aaral", "english": "student"}
+    ],
+    "category": "School Vocabulary", "difficulty": "beginner"
+  },
+  {
+    "id": "w009", "filipino": "guro", "english": "teacher",
+    "definition": "A person who teaches students.",
+    "exampleFilipino": "Mabait ang aming guro.", "exampleEnglish": "Our teacher is kind.",
+    "pronunciation": "GOO-roh", "syllables": ["gu", "ro"],
+    "usage": "Use 'guro' for a teacher of any gender. In class, students often address their teacher as 'Ma'am' or 'Sir'.",
+    "related": [
+      {"filipino": "Titser", "english": "teacher, from the English word"},
+      {"filipino": "Maestro / Maestra", "english": "male teacher / female teacher"},
+      {"filipino": "Mag-aaral", "english": "student"}
+    ],
+    "category": "School Vocabulary", "difficulty": "beginner"
+  },
+  {
+    "id": "w010", "filipino": "nanay", "english": "mother",
+    "definition": "A child's female parent.",
+    "exampleFilipino": "Nagluluto si Nanay ng hapunan.", "exampleEnglish": "Mother is cooking dinner.",
+    "pronunciation": "NAH-nigh", "syllables": ["na", "nay"],
+    "usage": "Use 'nanay' for mother. Many families also say 'mama' or 'inay'. When it is used like a name, as in 'si Nanay', it starts with a capital letter.",
+    "related": [
+      {"filipino": "Inay", "english": "mother, a more traditional word"},
+      {"filipino": "Mama", "english": "mother, also shortened to Ma"},
+      {"filipino": "Ina", "english": "mother, a formal word"},
+      {"filipino": "Magulang", "english": "parents"}
+    ],
+    "category": "Family and Relationships", "difficulty": "beginner"
+  },
+  {
+    "id": "w011", "filipino": "tatay", "english": "father",
+    "definition": "A child's male parent.",
+    "exampleFilipino": "Nagtatrabaho si Tatay sa opisina.", "exampleEnglish": "Father works in an office.",
+    "pronunciation": "TAH-tigh", "syllables": ["ta", "tay"],
+    "usage": "Use 'tatay' for father. Many families also say 'papa' or 'itay'. When it is used like a name, as in 'si Tatay', it starts with a capital letter.",
+    "related": [
+      {"filipino": "Itay", "english": "father, a more traditional word"},
+      {"filipino": "Papa", "english": "father, also shortened to Pa"},
+      {"filipino": "Ama", "english": "father, a formal word"},
+      {"filipino": "Magulang", "english": "parents"}
+    ],
+    "category": "Family and Relationships", "difficulty": "beginner"
+  },
+  {
+    "id": "w012", "filipino": "kapatid", "english": "sibling (brother or sister)",
+    "definition": "A brother or sister.",
+    "exampleFilipino": "May dalawa akong kapatid.", "exampleEnglish": "I have two siblings.",
+    "pronunciation": "kah-pah-TEED", "syllables": ["ka", "pa", "tid"],
+    "usage": "'Kapatid' means brother or sister and does not show gender. To be more specific, use 'kuya' for an older brother and 'ate' for an older sister.",
+    "related": [
+      {"filipino": "Kuya", "english": "older brother"},
+      {"filipino": "Ate", "english": "older sister"},
+      {"filipino": "Panganay", "english": "eldest child"},
+      {"filipino": "Bunso", "english": "youngest child"}
+    ],
+    "category": "Family and Relationships", "difficulty": "intermediate"
+  },
+  {
+    "id": "w013", "filipino": "kanin", "english": "cooked rice",
+    "definition": "Rice that has been cooked and is ready to eat.",
+    "exampleFilipino": "Gusto kong kumain ng kanin.", "exampleEnglish": "I want to eat rice.",
+    "pronunciation": "kah-NEEN", "syllables": ["ka", "nin"],
+    "usage": "'Kanin' is rice that has already been cooked. Uncooked rice is called 'bigas'. In a typical Filipino meal, kanin is eaten with 'ulam', the main dish.",
+    "related": [
+      {"filipino": "Bigas", "english": "uncooked rice"},
+      {"filipino": "Ulam", "english": "the dish eaten with rice"},
+      {"filipino": "Sinangag", "english": "garlic fried rice"}
+    ],
+    "category": "Food and Drinks", "difficulty": "beginner"
+  },
+  {
+    "id": "w014", "filipino": "tubig", "english": "water",
+    "definition": "A clear liquid that people drink.",
+    "exampleFilipino": "Uminom ka ng tubig.", "exampleEnglish": "Drink water.",
+    "pronunciation": "TOO-beeg", "syllables": ["tu", "big"],
+    "usage": "'Tubig' means water. To ask for a drink politely, you can say 'Pahingi po ng tubig.' (May I have some water, please.)",
+    "related": [
+      {"filipino": "Inumin", "english": "a drink or beverage"},
+      {"filipino": "Uminom", "english": "to drink"},
+      {"filipino": "Uhaw", "english": "thirsty"}
+    ],
+    "category": "Food and Drinks", "difficulty": "beginner"
+  },
+  {
+    "id": "w015", "filipino": "simbahan", "english": "church",
+    "definition": "A building where people go to pray and worship.",
+    "exampleFilipino": "Pumupunta kami sa simbahan tuwing Linggo.", "exampleEnglish": "We go to church every Sunday.",
+    "pronunciation": "sim-BAH-hahn", "syllables": ["sim", "ba", "han"],
+    "usage": "Use 'simbahan' for a church building. To go to church or attend Mass, the verb is 'magsimba'.",
+    "related": [
+      {"filipino": "Misa", "english": "Mass"},
+      {"filipino": "Magsimba", "english": "to go to church"},
+      {"filipino": "Dasal", "english": "prayer"}
+    ],
+    "category": "Places", "difficulty": "beginner"
+  },
+  {
+    "id": "w016", "filipino": "palengke", "english": "market",
+    "definition": "A place where people buy fresh food and other goods.",
+    "exampleFilipino": "Namimili si Nanay sa palengke.", "exampleEnglish": "Mother shops at the market.",
+    "pronunciation": "pah-LENG-keh", "syllables": ["pa", "leng", "ke"],
+    "usage": "A 'palengke' is a public market where people buy fresh food such as fish, meat, and vegetables. To go market shopping, the verb is 'mamalengke'.",
+    "related": [
+      {"filipino": "Pamilihan", "english": "marketplace"},
+      {"filipino": "Tindahan", "english": "store"},
+      {"filipino": "Mamili", "english": "to shop or buy"}
+    ],
+    "category": "Places", "difficulty": "beginner"
+  },
+  {
+    "id": "w017", "filipino": "masaya", "english": "happy",
+    "definition": "Feeling joy or pleasure.",
+    "exampleFilipino": "Masaya ako ngayon.", "exampleEnglish": "I am happy today.",
+    "pronunciation": "mah-SAH-yah", "syllables": ["ma", "sa", "ya"],
+    "usage": "Use 'masaya' to say you feel happy. It can also describe something fun, like an event or a gathering.",
+    "related": [
+      {"filipino": "Maligaya", "english": "joyful or happy"},
+      {"filipino": "Natutuwa", "english": "feeling pleased or glad"},
+      {"filipino": "Ngiti", "english": "smile"},
+      {"filipino": "Saya", "english": "joy or enjoyment"}
+    ],
+    "category": "Emotions", "difficulty": "beginner"
+  },
+  {
+    "id": "w018", "filipino": "malungkot", "english": "sad",
+    "definition": "Feeling sorrow or unhappiness.",
+    "exampleFilipino": "Malungkot siya dahil umalis ang kaibigan niya.", "exampleEnglish": "He or she is sad because their friend left.",
+    "pronunciation": "mah-LOONG-kot", "syllables": ["ma", "lung", "kot"],
+    "usage": "Use 'malungkot' to say you feel sad or lonely. It can also describe sad news or a sad situation.",
+    "related": [
+      {"filipino": "Lungkot", "english": "sadness"},
+      {"filipino": "Nalulungkot", "english": "feeling sad"},
+      {"filipino": "Malumbay", "english": "gloomy or sorrowful"},
+      {"filipino": "Luha", "english": "tears"}
+    ],
+    "category": "Emotions", "difficulty": "intermediate"
+  },
+  {
+    "id": "w019", "filipino": "pagtitiyaga", "english": "perseverance / patience",
+    "definition": "Steady effort and patience in doing something difficult.",
+    "exampleFilipino": "Kailangan ng pagtitiyaga upang matuto.", "exampleEnglish": "Perseverance is needed in order to learn.",
+    "pronunciation": "pahg-tee-TEE-yah-gah", "syllables": ["pag", "ti", "ti", "ya", "ga"],
+    "usage": "Use 'pagtitiyaga' for steady, patient effort when something is hard. The shorter word 'tiyaga' is also common, and the verb is 'magtiyaga' (to be patient and keep trying).",
+    "related": [
+      {"filipino": "Tiyaga", "english": "patience and persistence"},
+      {"filipino": "Magtiyaga", "english": "to be patient and keep trying"},
+      {"filipino": "Sipag", "english": "diligence"},
+      {"filipino": "Pasensya", "english": "patience"}
+    ],
+    "category": "Emotions", "difficulty": "advanced"
+  }
+]
